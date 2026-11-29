@@ -196,7 +196,7 @@ Les dates indiquées sont des **échéances de fusion sur `main`**.
 | ✅     | **T03** | Pilotage hebdo                          | 🔴 Must   | 👥 Tous                |
 | 🔄     | **T08** | Plan de recherche                       | 🔴 Must   | 🐬 TK                  |
 | ✅     | **T09** | Feuille de route idéation et conception | 🔴 Must   | 🐸 Antonin             |
-| ⬜     | **T10** | Gantt V1                                | 🔴 Must   | 👥 Tous                |
+| ✅     | **T10** | Gantt V1                                | 🔴 Must   | 👥 Tous                |
 | ⬜     | **T22** | Communication interne (premier jet)     | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
 | ⬜     | **T24** | Journal des difficultés                 | 🟠 Should | 👥 Tous                |
 | ⬜     | **T25** | README et index (squelette)             | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
