@@ -64,4 +64,9 @@ livrable a plusieurs fichiers (Gantt, revue). Le fichier est créé par la premi
 Hors livrables : l'organisation de l'équipe (T01–T04, T24 journal des difficultés) va dans
 [`planning.md`](planning.md), les documents d'Epitech restent dans `sujet/` sans modification.
 
+Sources : chaque livrable cite ses sources dans une section « Sources » numérotée, avec les numéros du
+[registre des sources](sources/README.md). On ne cite que ce qu'on a lu. Une source dont la licence autorise
+la copie (par exemple CC BY) peut être gardée dans `sources/`, avec un lien vers la copie locale à côté du
+lien officiel.
+
 Nommage : minuscules, sans accents ni espaces, tirets (`02-plan-de-recherche.md`).
