@@ -29,7 +29,7 @@ créés au fil des tâches : un nom sans lien n'existe pas encore.
 | 2   | Plan de recherche               | Cadrage | `02-plan-de-recherche.md`                  | ⬜ À faire  |
 | 3   | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md) | 📝 En cours |
 | 4   | PMP — document maître           | PMP     | `04-pmp.md`                                | ⬜ À faire  |
-| 5   | Diagramme de Gantt              | PMP     | `05-gantt/`                                | ⬜ À faire  |
+| 5 | Diagramme de Gantt | PMP | [`05-gantt/`](livrables/05-gantt/README.md) | 📝 En cours |
 | 6   | Profils et compétences          | PMP     | `06-personas.md`                           | ⬜ À faire  |
 | 7   | Liste de ressources             | PMP     | `07-ressources.md`                         | ⬜ À faire  |
 | 8   | Proposition de budget           | PMP     | `08-budget.xlsx`                           | ⬜ À faire  |

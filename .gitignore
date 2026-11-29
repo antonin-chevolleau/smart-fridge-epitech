@@ -7,3 +7,6 @@
 # claude files
 .claude
 CLAUDE.md
+
+# temporary libre office files
+.~*
