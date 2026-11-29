@@ -55,13 +55,14 @@ Règles de travail :
 
 ## 📁 Contenu du dépôt
 
-Le dépôt a trois zones :
+Le dépôt a quatre zones :
 
 | Où                           | Quoi                                                                                                   |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------ |
 | [`livrables/`](livrables/)   | **Ce qui est évalué** : les 12 livrables, un fichier chacun (tableau ci-dessus)                        |
 | [`planning.md`](planning.md) | **Organisation de l'équipe** : tâches, estimations, qui fait quoi et quand, suivi, jalons, difficultés |
 | [`sujet/`](sujet/)           | **Ce qui vient d'Epitech** : sujet officiel (PDF EN et traduction FR), exercice Gantt, modèle Excel    |
+| [`sources/`](sources/)       | **Sources** : [registre](sources/README.md) et copies locales des sources sous licence libre           |
 
 À côté : [`CONTRIBUTING.md`](CONTRIBUTING.md) (conventions de branches, commits, PR et nommage) et
 [`.github/workflows/mirror.yml`](.github/workflows/mirror.yml) (copie automatique de `main` vers le dépôt

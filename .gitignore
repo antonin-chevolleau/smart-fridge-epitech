@@ -3,3 +3,7 @@
 
 # temporary local files
 .tmp
+
+# claude files
+.claude
+CLAUDE.md
