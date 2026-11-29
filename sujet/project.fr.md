@@ -25,7 +25,10 @@
 
 ## 🎯 Contexte et mission
 
-Les objets connectés (thermostats, assistants vocaux, aspirateurs, serrures…) automatisent de plus en plus la maison. Une entreprise d'électroménager de taille moyenne voit ses marges sur les réfrigérateurs classiques se réduire face à une concurrence forte et une innovation en panne. Le conseil de direction envisage le **réfrigérateur intelligent connecté** comme prochain levier de croissance.
+Les objets connectés (thermostats, assistants vocaux, aspirateurs, serrures…) automatisent de plus en plus la
+maison. Une entreprise d'électroménager de taille moyenne voit ses marges sur les réfrigérateurs classiques se
+réduire face à une concurrence forte et une innovation en panne. Le conseil de direction envisage le
+**réfrigérateur intelligent connecté** comme prochain levier de croissance.
 
 Avant d'investir des millions, il veut savoir :
 
@@ -33,7 +36,9 @@ Avant d'investir des millions, il veut savoir :
 - si le projet a du **sens business**
 - s'il est **faisable** techniquement et opérationnellement
 
-En tant qu'expert en transformation numérique, notre rôle est de **cadrer**, **analyser** et **structurer** le projet pour éclairer une décision (_go/no-go_), de l'exploration initiale jusqu'à la préparation à la commercialisation.
+En tant qu'expert en transformation numérique, notre rôle est de **cadrer**, **analyser** et **structurer** le
+projet pour éclairer une décision (_go/no-go_), de l'exploration initiale jusqu'à la préparation à la
+commercialisation.
 
 > ⚠️ On **définit** les actions et on étudie faisabilité et viabilité — on ne les **exécute** pas.
 
@@ -70,7 +75,10 @@ En tant qu'expert en transformation numérique, notre rôle est de **cadrer**, *
 
 ## 🧭 Phase 1 — Cadrage
 
-Le but n'est **pas** de concevoir ou valider le produit, mais de définir les conditions dans lesquelles un produit pertinent, faisable et bien structuré pourrait être développé ensuite. L'entreprise n'a pas de méthode claire pour initier un projet au-delà de l'analyse de marché : il faut donc **structurer la phase d'idéation et de conception**.
+Le but n'est **pas** de concevoir ou valider le produit, mais de définir les conditions dans lesquelles un
+produit pertinent, faisable et bien structuré pourrait être développé ensuite. L'entreprise n'a pas de méthode
+claire pour initier un projet au-delà de l'analyse de marché : il faut donc **structurer la phase d'idéation
+et de conception**.
 
 Pour chaque étape de cette phase, décrire :
 
@@ -79,7 +87,8 @@ Pour chaque étape de cette phase, décrire :
 - **avec quels outils / méthodes** courants la réaliser
 - **dans quel ordre** elles s'enchaînent et comment elles dépendent les unes des autres
 
-> 🎯 Objectif : réduire l'incertitude, aligner les parties prenantes et préparer une décision éclairée avant d'engager temps, budget et ressources.
+> 🎯 Objectif : réduire l'incertitude, aligner les parties prenantes et préparer une décision éclairée avant
+> d'engager temps, budget et ressources.
 
 > ⚠️ Expliquer le _pourquoi, comment et quoi_ avant tout développement
 
@@ -87,20 +96,28 @@ Pour chaque étape de cette phase, décrire :
 
 Un ensemble cohérent de documents qui définissent **l'approche, pas les résultats** :
 
-- **Document de cadrage** — espace du problème, hypothèses initiales, périmètre et hors périmètre. Référence commune pour toutes les parties prenantes.
-- **Plan de recherche** — analyses à mener plus tard (étude de marché, recherche utilisateur, analyse concurrentielle) avec objectifs, méthodes et résultats attendus, sans les exécuter.
-- **Feuille de route de haut niveau** — étapes clés de l'idéation et de la conception, séquence et dépendances. Met l'accent sur _ce qui doit être clarifié_ et sur ce qu'il faut valider en premier, et pourquoi.
+- **Document de cadrage** — espace du problème, hypothèses initiales, périmètre et hors périmètre. Référence
+  commune pour toutes les parties prenantes.
+- **Plan de recherche** — analyses à mener plus tard (étude de marché, recherche utilisateur, analyse
+  concurrentielle) avec objectifs, méthodes et résultats attendus, sans les exécuter.
+- **Feuille de route de haut niveau** — étapes clés de l'idéation et de la conception, séquence et
+  dépendances. Met l'accent sur _ce qui doit être clarifié_ et sur ce qu'il faut valider en premier, et
+  pourquoi.
 
-> 💡 Ces livrables doivent montrer la capacité à anticiper, à structurer l'ambiguïté et à poser des bases solides.
+> 💡 Ces livrables doivent montrer la capacité à anticiper, à structurer l'ambiguïté et à poser des bases
+> solides.
 
 ---
 
 ## 🗂️ Phase 2 — Plan de management de projet (PMP)
 
-Structurer le chemin vers la livraison du produit : comment le projet serait **organisé, gouverné et contrôlé** s'il était lancé.
+Structurer le chemin vers la livraison du produit : comment le projet serait **organisé, gouverné et
+contrôlé** s'il était lancé.
 
-- Un **document maître léger** décrit l'approche globale et référence des **documents de support spécialisés** ; l'ensemble doit rester cohérent.
-- Tous les documents sont **itératifs** : ils sont mis à jour à chaque nouvel élément, contrainte ou lacune, et chaque modification doit être facilement identifiable dans les **commits** du dépôt.
+- Un **document maître léger** décrit l'approche globale et référence des **documents de support spécialisés**
+  ; l'ensemble doit rester cohérent.
+- Tous les documents sont **itératifs** : ils sont mis à jour à chaque nouvel élément, contrainte ou lacune,
+  et chaque modification doit être facilement identifiable dans les **commits** du dépôt.
 
 > ℹ️ S'inspirer de référentiels éprouvés (PMBOK, PRINCE2).
 
@@ -112,23 +129,30 @@ Planifier le projet, du cadrage à la livraison, en passant par la mise en œuvr
 - hypothèses sur l'enchaînement, la durée et le _staffing_ ;
 - points de décision, activités parallèles et liens logiques.
 
-Une **première version** expose le raisonnement et les hypothèses initiales, puis elle est **révisée** au fil du projet.
+Une **première version** expose le raisonnement et les hypothèses initiales, puis elle est **révisée** au fil
+du projet.
 
 ### 👥 Ressources humaines — profils et compétences
 
-À partir du cadrage et du planning, analyser le travail pour identifier les **compétences et profils** nécessaires (rôles, compétences, état d'esprit, au bon moment).
+À partir du cadrage et du planning, analyser le travail pour identifier les **compétences et profils**
+nécessaires (rôles, compétences, état d'esprit, au bon moment).
 
 - Format : un ensemble de **personas, une par page**.
-- Chaque persona décrit : le rôle, ses responsabilités principales, ses compétences clés et sa contribution au projet.
+- Chaque persona décrit : le rôle, ses responsabilités principales, ses compétences clés et sa contribution au
+  projet.
 
-> ℹ️ Cette analyse sert aussi de test de cohérence : si elle révèle des tâches manquantes ou sous-estimées, mettre à jour le plan et le Gantt.
+> ℹ️ Cette analyse sert aussi de test de cohérence : si elle révèle des tâches manquantes ou sous-estimées,
+> mettre à jour le plan et le Gantt.
 
 ### 🧰 Ressources matérielles — liste de ressources
 
-Anticiper tout ce qui est nécessaire au-delà des personnes : outils, technologies, équipements, services, formations, ateliers, autres supports.
+Anticiper tout ce qui est nécessaire au-delà des personnes : outils, technologies, équipements, services,
+formations, ateliers, autres supports.
 
-- Raisonner de façon réaliste sur la **disponibilité** et les **contraintes** : certaines ressources introduisent des délais ou des dépendances.
-- Format : un **tableau** listant les ressources, avec quantités et hypothèses de disponibilité quand c'est pertinent.
+- Raisonner de façon réaliste sur la **disponibilité** et les **contraintes** : certaines ressources
+  introduisent des délais ou des dépendances.
+- Format : un **tableau** listant les ressources, avec quantités et hypothèses de disponibilité quand c'est
+  pertinent.
 
 ### 💰 Coûts — proposition de budget
 
@@ -139,7 +163,8 @@ Traduire compétences et ressources en **projection budgétaire** :
 - distinction dépenses **ponctuelles** / **récurrentes**
 - choix justifiés, réalisme économique
 
-> ℹ️ Ce n'est pas un exercice de comptabilité et il n'y a pas de solution unique : la **cohérence et la pertinence** sont évaluées, pas l'exactitude.
+> ℹ️ Ce n'est pas un exercice de comptabilité et il n'y a pas de solution unique : la **cohérence et la
+> pertinence** sont évaluées, pas l'exactitude.
 
 ### ⚠️ Risques — registre des risques
 
@@ -151,7 +176,8 @@ Identifier **au moins 5 risques majeurs**, chacun avec :
 
 > ℹ️ La pertinence prime sur l'exhaustivité : viser les risques les plus critiques.
 
-Si un risque touche le planning, le budget, les ressources ou les compétences, mettre à jour les documents correspondants.
+Si un risque touche le planning, le budget, les ressources ou les compétences, mettre à jour les documents
+correspondants.
 
 ### 📣 Communication
 
