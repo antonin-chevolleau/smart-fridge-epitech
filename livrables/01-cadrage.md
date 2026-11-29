@@ -34,7 +34,7 @@ d'équipe)_.
 | #   | Objectif                                                                                                    | Mesure                                                        | Échéance                                  |
 | --- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ----------------------------------------- |
 | O1  | Remettre au board un dossier qui lui permet de décider du financement de la phase d'études                  | Dossier complet (cadrage, plan de recherche, PMP) remis       | Jalon G0 : 13/12/2026                     |
-| O2  | Confirmer ou infirmer chaque hypothèse à tester (H1 à H7) avant la décision produit                         | Une conclusion par hypothèse, appuyée sur une étude du T08    | Jalon G1 : date fixée en T09              |
+| O2  | Confirmer ou infirmer chaque hypothèse à tester (H1 à H7) avant la décision produit                         | Une conclusion par hypothèse, appuyée sur une étude du T08    | Jalon G1 : ≈ M9                           |
 | O3  | En cas de go, lancer en France un réfrigérateur connecté conforme à la réglementation européenne applicable | Déclaration UE de conformité, AIPD réalisée, produit en vente | ≈ 30 mois après G0 _(hypothèse d'équipe)_ |
 | O4  | Garantir que le projet crée de la valeur pour l'entreprise                                                  | Valeur actuelle nette positive / retour sur investissement    | Seuil chiffré en T17                      |
 
@@ -232,14 +232,15 @@ jalon est un point de décision go/kill et d'allocation des ressources [3].
 
 Notre dossier sera remis le 13/12, mais les critères ci-dessous se mesurent avec les **résultats des études**,
 qui seront menées plus tard. Nous proposons donc plusieurs points de décision (**proposition à valider**,
-repris ensuite dans la feuille de route T09 et le Gantt T10) :
+détaillés dans la [feuille de route](03-feuille-de-route.md) et repris dans le Gantt T10) :
 
 | Jalon  | Quand                                    | Décision                                                                         |
 | ------ | ---------------------------------------- | -------------------------------------------------------------------------------- |
 | **G0** | Remise de ce dossier au board            | Financer la phase d'idéation et de conception, dont les études de T08            |
-| **G1** | Fin des études (date fixée en T09)       | **Go/no-go produit** sur les 4 axes ci-dessous                                   |
+| PC1    | Fin de la découverte (≈ M4)              | Point de contrôle : le besoin est-il confirmé ? Poursuivre, compléter ou arrêter |
+| **G1** | Fin de la conception (≈ M9)              | **Go/no-go produit** sur les 4 axes ci-dessous                                   |
 | **G2** | Fin du prototypage (≈ mois 18)           | Conformité démontrée (essais, dossier technique) : passage à l'industrialisation |
-| **G3** | Fin de la phase pilote (critères en T09) | Passage au lancement général                                                     |
+| **G3** | Fin de la phase pilote (critères en T10) | Passage au lancement général                                                     |
 
 ### Critères par axe
 
@@ -348,6 +349,6 @@ sont ceux du [registre des sources](../sources/README.md).
 | Vérifier les sources sur la sécurité avant de les citer         | TK           | veille (T06)                |
 | Étayer la fabrication hybride (pratiques des concurrents)       | TK           | veille (T06)                |
 | Calibrer les seuils chiffrés du go/no-go                        | Antonin + TK | après T06                   |
-| Valider les jalons G0 à G3 et fixer la durée de la phase pilote | Antonin      | feuille de route (T09)      |
+| Fixer la durée et les critères de la phase pilote               | Antonin      | Gantt (T10)                 |
 | Chiffrer le coût récurrent du cloud, la VAN et le ROI           | TK + Antonin | budget (T17)                |
 | Trancher la proposition de valeur : confort ou fiabilité        | —            | recherche utilisateur (T08) |
