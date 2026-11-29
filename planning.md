@@ -57,7 +57,8 @@ sa PR** sur `main`.
 - **h** : heures optimiste – réaliste.
 - **●** : tâche sur le chemin critique.
 - **Sem.** : semaines de travail (`·` = mise à jour ponctuelle).
-- **Statut** : ✅ fusionnée · ⬜ à faire · `1/2` tâche livrée en deux temps, première partie fusionnée.
+- **Statut** : ✅ fusionnée · ⬜ à faire · 🔄 en cours · ❌ abandonné · `1/2` tâche livrée en deux temps,
+  première partie fusionnée.
 - Les pages (`p.3`) renvoient au PDF du sujet ([`sujet/project.pdf`](sujet/project.pdf)).
 
 ---
@@ -70,18 +71,18 @@ sa PR** sur `main`.
 | --- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | --------- | ----- | -------------- | -------- | --- | ------ |
 | T01 | Mise en place du dépôt et du suivi | Arborescence des livrables, conventions de branches, commits et PR, tâches saisies. **Fin** : arborescence fusionnée sur `main`, toutes les tâches suivies. p.4 (traçabilité) | —    | 🔴 Must   | 0,5–1 | Antonin        | S1       |     | ✅     |
 | T02 | Planning de l'équipe               | Résultat des étapes d'estimation et de répartition, versionné. **Fin** : fichier fusionné, mis à jour après chaque réunion                                                    | T01  | 🔴 Must   | 0,5–1 | Antonin        | S1 · · · |     | ✅     |
-| T03 | Pilotage hebdo                     | 1 réunion par semaine (avancement, blocages, replanification) + relecture et fusion des PR. **Fin** : 4 réunions tenues, décisions notées                                     | —    | 🔴 Must   | 4–7   | Antonin + tous | S1–S4    |     | ⬜     |
-| T04 | Préparation des suivis pédago      | Point d'avancement et questions à poser. **Fin** : liste prête la veille de chaque suivi                                                                                      | —    | 🟠 Should | 0,5–1 | Xavier         | S1, S3   |     | ⬜     |
+| T03 | Pilotage hebdo                     | 1 réunion par semaine (avancement, blocages, replanification) + relecture et fusion des PR. **Fin** : 4 réunions tenues, décisions notées                                     | —    | 🔴 Must   | 4–7   | Antonin + tous | S1–S4    |     | ✅     |
+| T04 | Préparation des suivis pédago      | Point d'avancement et questions à poser. **Fin** : liste prête la veille de chaque suivi                                                                                      | —    | 🟠 Should | 0,5–1 | Xavier         | S1, S3   |     | ❌     |
 
 ### 🔍 Phase 1 : Cadrage
 
 | ID  | Tâche                                     | Contenu et critère de fin                                                                                                                                                                                      | Dép.     | Prio    | h       | Qui              | Sem. | ●   | Statut |
 | --- | ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | ------- | ---------------- | ---- | --- | ------ |
-| T05 | Hypothèses sur l'entreprise et le produit | Taille de l'entreprise, marché cible, positionnement et fonctions clés, fabrication interne ou sous-traitée, horizon de commercialisation. **Fin** : 1 page validée par les 3 membres en réunion. p.3          | —        | 🔴 Must | 1,5–2,5 | TK + tous        | S1   |     | ⬜     |
-| T06 | Veille marché et concurrence              | Recherche documentaire sourcée : concurrents, prix publics, adoption, briques techniques, réglementation (CE, RGPD). **Fin** : ≥ 10 sources datées, résumées en 1 ligne chacune. p.2 + p.8                     | —        | 🔴 Must | 1,5–3   | TK               | S1   | ●   | ⬜     |
-| T07 | Document de cadrage                       | Problème, hypothèses initiales, périmètre et hors périmètre, parties prenantes, critères du go/no-go. **Fin** : document fusionné couvrant les 4 rubriques imposées. p.3                                       | T05, T06 | 🔴 Must | 2–3     | Antonin + Xavier | S1   | ●   | ⬜     |
-| T08 | Plan de recherche                         | Étude de marché, recherche utilisateur, analyse concurrentielle et **faisabilité technique** : pour chacune, objectifs, méthodes et résultats attendus. **Fin** : 4 études décrites selon ces 3 rubriques. p.3 | T07      | 🔴 Must | 1,5–2,5 | TK               | S2   | ●   | ⬜     |
-| T09 | Feuille de route idéation et conception   | Étapes, pourquoi, outils et méthodes, ordre, dépendances, ce qu'il faut valider en premier et pourquoi. **Fin** : les 4 points « You must clearly describe » sont couverts. p.3                                | T07, T08 | 🔴 Must | 1,5–2,5 | Antonin          | S2   | ●   | ⬜     |
+| T05 | Hypothèses sur l'entreprise et le produit | Taille de l'entreprise, marché cible, positionnement et fonctions clés, fabrication interne ou sous-traitée, horizon de commercialisation. **Fin** : 1 page validée par les 3 membres en réunion. p.3          | —        | 🔴 Must | 1,5–2,5 | TK + tous        | S1   |     | 🔄     |
+| T06 | Veille marché et concurrence              | Recherche documentaire sourcée : concurrents, prix publics, adoption, briques techniques, réglementation (CE, RGPD). **Fin** : ≥ 10 sources datées, résumées en 1 ligne chacune. p.2 + p.8                     | —        | 🔴 Must | 1,5–3   | TK               | S1   | ●   | 🔄     |
+| T07 | Document de cadrage                       | Problème, hypothèses initiales, périmètre et hors périmètre, parties prenantes, critères du go/no-go. **Fin** : document fusionné couvrant les 4 rubriques imposées. p.3                                       | T05, T06 | 🔴 Must | 2–3     | Antonin + Xavier | S1   | ●   | 🔄     |
+| T08 | Plan de recherche                         | Étude de marché, recherche utilisateur, analyse concurrentielle et **faisabilité technique** : pour chacune, objectifs, méthodes et résultats attendus. **Fin** : 4 études décrites selon ces 3 rubriques. p.3 | T07      | 🔴 Must | 1,5–2,5 | TK               | S2   | ●   | 🔄     |
+| T09 | Feuille de route idéation et conception   | Étapes, pourquoi, outils et méthodes, ordre, dépendances, ce qu'il faut valider en premier et pourquoi. **Fin** : les 4 points « You must clearly describe » sont couverts. p.3                                | T07, T08 | 🔴 Must | 1,5–2,5 | Antonin          | S2   | ●   | 🔄     |
 
 ### 🗂️ Phase 2 : PMP
 
