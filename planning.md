@@ -14,6 +14,7 @@ sa PR** sur `main`.
 - [Tâches](#-tâches)
 - [Totaux et marge](#-totaux-et-marge)
 - [Planning semaine par semaine](#-planning-semaine-par-semaine)
+- [Suivi hebdomadaire](#-suivi-hebdomadaire)
 - [Jalons](#-jalons)
 - [Journal des difficultés](#-journal-des-difficultés)
 
@@ -169,6 +170,69 @@ Les dates indiquées sont des **échéances de fusion sur `main`**.
 | TK       | T23 (lun 07/12) · T12 (mar 08/12) · T20 (mar 08/12) · T26 : cohérence des chiffres et des liens (ven 11/12) · T27 (ven 11/12) · contenu de T28                                                  |
 | Xavier   | T20 et T11 : V2 du journal des révisions (mer 09/12) · T25 : version finale du README (jeu 10/12) · T26 : orthographe et mise en forme (ven 11/12) · T28 : assemblage du deck (ven 11/12) · T24 |
 | Tous     | **Sam 12/12 → dim 13/12 : marge, aucune tâche prévue**                                                                                                                                          |
+
+---
+
+## 📅 Suivi hebdomadaire
+
+### S1 : 16/11 → 22/11 · Cadrage
+
+| Statut | Tâche   | Description                                            | Priorité  | Responsable            |
+| ------ | ------- | ------------------------------------------------------ | --------- | ---------------------- |
+| ✅     | **T01** | Mise en place du dépôt et du suivi                     | 🔴 Must   | 🐸 Antonin             |
+| ✅     | **T02** | Planning de l'équipe                                   | 🔴 Must   | 🐸 Antonin             |
+| ✅     | **T03** | Pilotage hebdo                                         | 🔴 Must   | 👥 Tous                |
+| ❌     | **T04** | Préparation des suivis pédago (préparation du suivi 1) | 🟠 Should | 🐙 Xavier              |
+| 🔄     | **T05** | Hypothèses sur l'entreprise et le produit              | 🔴 Must   | 👥 Tous                |
+| 🔄     | **T06** | Veille marché et concurrence                           | 🔴 Must   | 🐬 TK                  |
+| ✅     | **T07** | Document de cadrage                                    | 🔴 Must   | 🐸 Antonin + 🐙 Xavier |
+| ⬜     | **T14** | Fiches personas (gabarit commun des fiches)            | 🔴 Must   | 🐙 Xavier              |
+| ❌     | **T24** | Journal des difficultés                                | 🟠 Should | 👥 Tous                |
+
+### S2 : 23/11 → 29/11 · Fin du cadrage et Gantt V1
+
+| Statut | Tâche   | Description                             | Priorité  | Responsable            |
+| ------ | ------- | --------------------------------------- | --------- | ---------------------- |
+| ✅     | **T03** | Pilotage hebdo                          | 🔴 Must   | 👥 Tous                |
+| 🔄     | **T08** | Plan de recherche                       | 🔴 Must   | 🐬 TK                  |
+| 🔄     | **T09** | Feuille de route idéation et conception | 🔴 Must   | 🐸 Antonin             |
+| ⬜     | **T10** | Gantt V1                                | 🔴 Must   | 👥 Tous                |
+| ⬜     | **T22** | Communication interne (premier jet)     | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
+| ⬜     | **T24** | Journal des difficultés                 | 🟠 Should | 👥 Tous                |
+| ⬜     | **T25** | README et index (squelette)             | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
+
+### S3 : 30/11 → 06/12 · Ressources, budget, risques
+
+| Statut | Tâche   | Description                                            | Priorité  | Responsable            |
+| ------ | ------- | ------------------------------------------------------ | --------- | ---------------------- |
+| ⬜     | **T03** | Pilotage hebdo                                         | 🔴 Must   | 👥 Tous                |
+| ⬜     | **T04** | Préparation des suivis pédago (préparation du suivi 2) | 🟠 Should | 🐙 Xavier              |
+| ⬜     | **T11** | Journal des révisions du Gantt (V1 du journal)         | 🔴 Must   | 🐙 Xavier              |
+| ⬜     | **T13** | Liste des rôles du projet                              | 🔴 Must   | 🐸 Antonin             |
+| ⬜     | **T14** | Fiches personas (toutes les fiches)                    | 🔴 Must   | 🐙 Xavier              |
+| ⬜     | **T15** | Liste des ressources matérielles                       | 🔴 Must   | 🐬 TK                  |
+| ⬜     | **T16** | Recherche de fourchettes de prix                       | 🔴 Must   | 🐬 TK + 🐸 Antonin     |
+| ⬜     | **T17** | Proposition de budget (Excel)                          | 🔴 Must   | 🐬 TK + 🐸 Antonin     |
+| ⬜     | **T18** | Registre des risques                                   | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
+| ⬜     | **T19** | Imprévus simulés                                       | 🟠 Should | 🐬 TK                  |
+| ⬜     | **T22** | Communication interne (version finale)                 | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
+| ⬜     | **T24** | Journal des difficultés                                | 🟠 Should | 👥 Tous                |
+
+### S4 : 07/12 → 13/12 · Consolidation et rendu
+
+| Statut | Tâche   | Description                                    | Priorité  | Responsable            |
+| ------ | ------- | ---------------------------------------------- | --------- | ---------------------- |
+| ⬜     | **T03** | Pilotage hebdo                                 | 🔴 Must   | 👥 Tous                |
+| ⬜     | **T11** | Journal des révisions du Gantt (V2 du journal) | 🔴 Must   | 🐙 Xavier              |
+| ⬜     | **T12** | Stratégie de production et de livraison        | 🔴 Must   | 🐬 TK                  |
+| ⬜     | **T20** | Gantt V2 et mise en cohérence                  | 🔴 Must   | 👥 Tous                |
+| ⬜     | **T21** | Document maître du PMP                         | 🔴 Must   | 🐸 Antonin             |
+| ⬜     | **T23** | Communication exécutive                        | 🔴 Must   | 🐬 TK                  |
+| ⬜     | **T24** | Journal des difficultés                        | 🟠 Should | 👥 Tous                |
+| ⬜     | **T25** | README et index (version finale)               | 🔴 Must   | 🐙 Xavier + 🐸 Antonin |
+| ⬜     | **T26** | Relecture croisée finale                       | 🔴 Must   | 👥 Tous                |
+| ⬜     | **T27** | Exports PDF                                    | 🟠 Should | 🐬 TK                  |
+| ⬜     | **T28** | Slides de soutenance V1                        | 🟠 Should | 👥 Tous                |
 
 ---
 

@@ -27,7 +27,7 @@ créés au fil des tâches : un nom sans lien n'existe pas encore.
 | --- | ------------------------------- | ------- | ------------------------------------------ | ----------- |
 | 1   | Document de cadrage             | Cadrage | [`01-cadrage.md`](livrables/01-cadrage.md) | 📝 En cours |
 | 2   | Plan de recherche               | Cadrage | `02-plan-de-recherche.md`                  | ⬜ À faire  |
-| 3   | Feuille de route de haut niveau | Cadrage | `03-feuille-de-route.md`                   | ⬜ À faire  |
+| 3   | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md) | 📝 En cours |
 | 4   | PMP — document maître           | PMP     | `04-pmp.md`                                | ⬜ À faire  |
 | 5   | Diagramme de Gantt              | PMP     | `05-gantt/`                                | ⬜ À faire  |
 | 6   | Profils et compétences          | PMP     | `06-personas.md`                           | ⬜ À faire  |
