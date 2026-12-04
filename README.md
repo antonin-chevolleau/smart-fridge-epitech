@@ -23,20 +23,20 @@ direction veut savoir :
 Chaque livrable a son fichier dans [`livrables/`](livrables/), numéroté comme dans le sujet. Les fichiers sont
 créés au fil des tâches : un nom sans lien n'existe pas encore.
 
-| #   | Livrable                        | Phase   | Fichier                                    | Statut      |
-| --- | ------------------------------- | ------- | ------------------------------------------ | ----------- |
-| 1   | Document de cadrage             | Cadrage | [`01-cadrage.md`](livrables/01-cadrage.md) | 📝 En cours |
-| 2   | Plan de recherche               | Cadrage | `02-plan-de-recherche.md`                  | ⬜ À faire  |
+| #   | Livrable                        | Phase   | Fichier                                                      | Statut      |
+| --- | ------------------------------- | ------- | ------------------------------------------------------------ | ----------- |
+| 1   | Document de cadrage             | Cadrage | [`01-cadrage.md`](livrables/01-cadrage.md)                   | 📝 En cours |
+| 2   | Plan de recherche               | Cadrage | `02-plan-de-recherche.md`                                    | ⬜ À faire  |
 | 3   | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md) | 📝 En cours |
-| 4   | PMP — document maître           | PMP     | `04-pmp.md`                                | ⬜ À faire  |
-| 5 | Diagramme de Gantt | PMP | [`05-gantt/`](livrables/05-gantt/README.md) | 📝 En cours |
-| 6   | Profils et compétences          | PMP     | `06-personas.md`                           | ⬜ À faire  |
-| 7   | Liste de ressources             | PMP     | `07-ressources.md`                         | ⬜ À faire  |
-| 8   | Proposition de budget           | PMP     | `08-budget.xlsx`                           | ⬜ À faire  |
-| 9   | Registre des risques            | PMP     | `09-risques.md`                            | ⬜ À faire  |
-| 10  | Communication interne           | PMP     | `10-communication-interne.md`              | ⬜ À faire  |
-| 11  | Communication exécutive         | PMP     | `11-communication-executive.md`            | ⬜ À faire  |
-| 12  | Revue de groupe                 | Rendu   | `12-revue/`                                | ⬜ À faire  |
+| 4   | PMP — document maître           | PMP     | `04-pmp.md`                                                  | ⬜ À faire  |
+| 5   | Diagramme de Gantt              | PMP     | [`05-gantt/`](livrables/05-gantt/README.md)                  | 📝 En cours |
+| 6   | Profils et compétences          | PMP     | `06-personas.md`                                             | ⬜ À faire  |
+| 7   | Liste de ressources             | PMP     | `07-ressources.md`                                           | ⬜ À faire  |
+| 8   | Proposition de budget           | PMP     | `08-budget.xlsx`                                             | ⬜ À faire  |
+| 9   | Registre des risques            | PMP     | `09-risques.md`                                              | ⬜ À faire  |
+| 10  | Communication interne           | PMP     | `10-communication-interne.md`                                | ⬜ À faire  |
+| 11  | Communication exécutive         | PMP     | `11-communication-executive.md`                              | ⬜ À faire  |
+| 12  | Revue de groupe                 | Rendu   | `12-revue/`                                                  | ⬜ À faire  |
 
 ## 🗺️ Démarche
 
