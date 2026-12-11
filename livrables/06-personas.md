@@ -94,10 +94,10 @@ révisions (T11).
 | #   | Ligne                          | Correction proposée                                                                                                                                                                                | Raison                                                                                                                                                                                                                                                                                                                                                         |
 | --- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | 6.3                            | « Dossier de décision et communication **au comité de pilotage** pour PC1 »                                                                                                                        | C'est le comité de pilotage qui décide en PC1 (2.3), pas le Board.                                                                                                                                                                                                                                                                                             |
-| 2   | 4.1, 4.3                       | Ajouter R&D en second rôle                                                                                                                                                                         | 4.1 : passage de relais entre la conception et la production. 4.3 : corriger les défauts que révèle la présérie. La conception pour la fabrication (DFM) associe concepteurs, production, qualité et achats pour réduire coûts et défauts [23].                                                                                                                |
+| 2   | 4.1, 4.3                       | Ajouter R&D en second rôle                                                                                                                                                                         | 4.1 : passage de relais entre la conception et la production. 4.3 : corriger les défauts que révèle la présérie. La conception pour la fabrication (DFM) associe concepteurs, production, qualité et achats _(hypothèse d'équipe)_.                                                                                                                |
 | 3   | 3.4 ; nouvelle ligne 6.8       | Renommer 3.4 « Sécurité du produit : exigences du CRA ». Créer 6.8 « Gestion des vulnérabilités (CRA), se poursuit après le lancement », rôle Sécurité, du 04/10/2027 (début de 3.4) au 03/07/2029 | La gestion des vulnérabilités ne s'arrête pas à la fin du prototypage : le CRA l'impose pendant toute la période d'assistance du produit [13]. Dans le Gantt, « en continu » s'arrête à la fin du projet.                                                                                                                                                      |
 | 4   | 2.4, 2.5, 3.3, 3.5, 5.2        | Ajouter DPO en second rôle                                                                                                                                                                         | Protection des données dès la conception (RGPD, art. 25) [9] : le DPO intervient à chaque étape où un traitement de données est décidé ou commence (exigences, architecture, application et cloud, tests avec des utilisateurs, pilote).                                                                                                                       |
-| 5   | nouvelle ligne en phase 5      | « Montée en cadence et constitution des stocks », rôle Production, de la fin de 4.7 jusqu'au lancement général (5.4)                                                                               | La présérie ne produit que quelques appareils pour valider la ligne, pas le stock d'un lancement national. La montée en cadence est le passage progressif d'une production réduite au rythme de série [24]. Voir ci-dessous.                                                                                                                                   |
+| 5   | nouvelle ligne en phase 5      | « Montée en cadence et constitution des stocks », rôle Production, de la fin de 4.7 jusqu'au lancement général (5.4)                                                                               | La présérie ne produit que quelques appareils pour valider la ligne, pas le stock d'un lancement national. La montée en cadence est le passage progressif d'une production réduite au rythme de série _(hypothèse d'équipe)_. Voir ci-dessous.                                                                                                                                   |
 | 6   | 2.2                            | Ajouter UX en second rôle                                                                                                                                                                          | L'étude des utilisateurs relève de la recherche utilisateur [21]. En 2.4, l'UX rédige les personas et les exigences : si elle n'a pas participé aux études de 2.2, elle travaille à partir de comptes rendus et une partie des observations se perd.                                                                                                           |
 | 7   | 2.6                            | Ajouter Études en second rôle                                                                                                                                                                      | La mesure du consentement à payer est une étude de marché, qui sert à fixer le prix [17].                                                                                                                                                                                                                                                                      |
 | 8   | 2.6, 6.4                       | Retirer « VAN » de 2.6 ; renommer 6.4 « Dossier de décision pour G1 (dont calcul de la VAN) »                                                                                                      | Le chef de projet calcule la VAN avec l'appui de la direction financière, à partir des résultats des autres rôles (coûts, consentement à payer), et la présente au Board pour G1. Le Board décide, il ne calcule pas.                                                                                                                                          |
@@ -176,7 +176,7 @@ cause.
 
 - Froid et thermique, électronique embarquée, conception assistée par ordinateur.
 - Prototypage et essais.
-- Conception pour la fabrication (DFM), avec la production, la qualité et les achats [23].
+- Conception pour la fabrication (DFM), avec la production, la qualité et les achats _(hypothèse d'équipe)_.
 
 **État d'esprit** : pense à la fabrication dès les premiers croquis ; tient pour non négociable que le
 froid fonctionne sans connexion.
@@ -262,13 +262,13 @@ le volet conformité des dossiers G1 et G2.
 - Mettre en place l'outillage et la ligne d'assemblage (4.1), valider la présérie (4.3, 4.7) et établir la
   déclaration UE de conformité (4.4).
 - Préparer le SAV et former les techniciens (4.5), puis assurer le SAV de la phase pilote (5.2).
-- Organiser la montée en cadence et la constitution des stocks avant le lancement général [24].
+- Organiser la montée en cadence et la constitution des stocks avant le lancement général _(hypothèse d'équipe)_.
 
 **Compétences clés**
 
 - Méthodes industrielles, achats, logistique.
 - Qualité et marquage CE.
-- Conception pour la fabrication (DFM) [23] et montée en cadence [24].
+- Conception pour la fabrication (DFM) et montée en cadence _(hypothèse d'équipe)_.
 
 **État d'esprit** : anticipe les délais des fournisseurs ; refuse de lancer la série tant que la présérie
 n'est pas validée.
@@ -356,10 +356,3 @@ numérotation a donc des trous.
     [link.springer.com](https://link.springer.com/article/10.1007/s11747-019-00666-6)
 21. GOV.UK (Government Digital Service), _Service Manual_ : méthodes de recherche utilisateur, en ligne.
     [gov.uk](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)
-
-**Industrialisation**
-
-23. Kaizen Institute, _Conception pour la fabrication (DFM) : principes, processus et bonnes pratiques_,
-    en ligne. [kaizen.com](https://kaizen.com/fr/publications/conception-pour-la-fabrication-dfm/)
-24. KPMG en France, _Montée en cadence industrielle : réussir son ramp-up_, 12/02/2026.
-    [kpmg.com](https://kpmg.com/fr/fr/articles/industrie/reussir-ramp-up-industriel.html)
