@@ -89,3 +89,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [50] EUR-Lex : accès aux données générées par les appareils connectés et partage de celles-ci.
 | 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
 - [51] ISO : cadre pour un système de management de la sécurité de l’information.
+| 52 | ISO | ISO/IEC 27402 IoT security | en ligne | [www.iso.org](https://www.iso.org/standard/80375.html) | ⚠️ | — |
+- [52] ISO : exigences et recommandations de sécurité applicables aux produits IoT.
