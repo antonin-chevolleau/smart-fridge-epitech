@@ -50,6 +50,8 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 34 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
 | 35 | CISA | Securing Internet of Things Devices | en ligne | [www.cisa.gov](https://www.cisa.gov/topics/internet-things) | ⚠️ | — |
 | 36 | FTC | Internet of Things report | en ligne | [www.ftc.gov](https://www.ftc.gov/reports/internet-things-privacy-security-era-connected-devices) | ⚠️ | — |
+| 37 | ICO | Smart products guidance | en ligne | [ico.org.uk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking-and-messaging/how-do-we-comply-with-data-protection-law/connected-devices/) | ⚠️ | — |
+| 38 | EDPB | Guidelines 3/2019 | en ligne | [www.edpb.europa.eu](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video-devices_en) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -61,3 +63,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [34] OWASP : catégories de vulnérabilités à prendre en compte dans l’analyse du produit.
 - [35] CISA : bonnes pratiques publiques pour renforcer la sécurité des appareils connectés.
 - [36] FTC : attentes en matière de protection de la vie privée et de sécurité des produits.
+- [37] ICO : protection des données associées aux produits domestiques connectés.
+- [38] EDPB : principes du RGPD pertinents pour les capteurs et caméras domestiques.
