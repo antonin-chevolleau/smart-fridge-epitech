@@ -73,3 +73,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 43 | FAO | Food loss and waste | en ligne | [www.fao.org](https://www.fao.org/platform-food-loss-waste/en/) | ⚠️ | — |
 - [42] ADEME : contexte français et leviers permettant de réduire le gaspillage.
 - [43] FAO : définitions et ressources internationales consacrées aux pertes alimentaires.
+| 44 | UNEP | Food Waste Index Report 2024 | en ligne | [www.unep.org](https://www.unep.org/resources/publication/food-waste-index-report-2024) | ⚠️ | — |
+- [44] UNEP : données comparables relatives au gaspillage alimentaire des ménages.
