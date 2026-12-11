@@ -64,6 +64,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 48 | EUR-Lex | RGPD, article 25 | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj#d1e2238-1-1) | ⚠️ | — |
 | 49 | EUR-Lex | Data Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | ⚠️ | — |
 | 50 | EUR-Lex | Cyber Resilience Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) | ⚠️ | — |
+| 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -89,3 +90,4 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [48] EUR-Lex : protection des données intégrée dès la conception et appliquée par défaut.
 - [49] EUR-Lex : accès aux données générées par les appareils connectés et partage de celles-ci.
 - [50] EUR-Lex : obligations européennes en matière de cybersécurité des produits numériques.
+- [51] ISO : cadre pour un système de management de la sécurité de l’information.
