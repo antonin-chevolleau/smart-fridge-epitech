@@ -66,6 +66,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 50 | EUR-Lex | Cyber Resilience Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) | ⚠️ | — |
 | 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
 | 52 | ISO | ISO/IEC 27402 IoT security | en ligne | [www.iso.org](https://www.iso.org/standard/80375.html) | ⚠️ | — |
+| 53 | Bluetooth SIG | Core Specification | en ligne | [www.bluetooth.com](https://www.bluetooth.com/specifications/specs/core-specification-5-4/) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -93,3 +94,4 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [50] EUR-Lex : obligations européennes en matière de cybersécurité des produits numériques.
 - [51] ISO : cadre pour un système de management de la sécurité de l’information.
 - [52] ISO : exigences et recommandations de sécurité applicables aux produits IoT.
+- [53] Bluetooth SIG : référence publique pour le protocole radio envisagé pour le produit.
