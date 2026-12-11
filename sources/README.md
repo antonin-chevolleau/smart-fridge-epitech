@@ -61,3 +61,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 37 | FTC | Internet of Things report | en ligne | [www.ftc.gov](https://www.ftc.gov/reports/internet-things-privacy-security-era-connected-devices) | ⚠️ | — |
 - [36] CISA : bonnes pratiques publiques pour renforcer la sécurité des appareils connectés.
 - [37] FTC : attentes en matière de protection de la vie privée et de sécurité des produits.
+| 38 | ICO | Smart products guidance | en ligne | [ico.org.uk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking-and-messaging/how-do-we-comply-with-data-protection-law/connected-devices/) | ⚠️ | — |
+| 39 | EDPB | Guidelines 3/2019 | en ligne | [www.edpb.europa.eu](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video-devices_en) | ⚠️ | — |
+- [38] ICO : protection des données associées aux produits domestiques connectés.
+- [39] EDPB : principes du RGPD pertinents pour les capteurs et caméras domestiques.
