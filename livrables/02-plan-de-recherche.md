@@ -30,6 +30,13 @@ résultats attendus des décisions qui restent des hypothèses d'équipe.
 - H6 : l'intégration technique et réglementaire est maîtrisable ;
 - H7 : le segment des foyers de 2 à 4 personnes est pertinent.
 
+## Vérification du segment prioritaire
+
+L'hypothèse de segment ne sera retenue que si elle résiste à une comparaison structurée. Le questionnaire devra
+inclure au minimum trois profils : personne seule, foyer de 2 à 4 personnes et foyer de 5 personnes ou plus.
+Pour chaque profil, l'équipe comparera la fréquence des irritants, l'intérêt pour les fonctions proposées et la
+tolérance au prix. L'échantillon et les résultats seront documentés avant toute conclusion.
+
 ## Critères de décision
 
 Chaque hypothèse sera classée **confirmée**, **infirmée** ou **à approfondir**, avec un niveau de confiance et les
