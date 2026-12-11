@@ -75,3 +75,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [43] FAO : définitions et ressources internationales consacrées aux pertes alimentaires.
 | 44 | UNEP | Food Waste Index Report 2024 | en ligne | [www.unep.org](https://www.unep.org/resources/publication/food-waste-index-report-2024) | ⚠️ | — |
 - [44] UNEP : données comparables relatives au gaspillage alimentaire des ménages.
+| 45 | Eurostat | Household consumption by purpose | en ligne | [ec.europa.eu](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_consumption_by_purpose) | ⚠️ | — |
+- [45] Eurostat : contexte statistique européen concernant les dépenses alimentaires.
