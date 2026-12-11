@@ -69,6 +69,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 53 | Bluetooth SIG | Core Specification | en ligne | [www.bluetooth.com](https://www.bluetooth.com/specifications/specs/core-specification-5-4/) | ⚠️ | — |
 | 54 | Connectivity Standards Alliance | Matter | en ligne | [csa-iot.org](https://csa-iot.org/all-solutions/matter/) | ⚠️ | — |
 | 55 | GS1 | Digital Link standard | en ligne | [www.gs1.org](https://www.gs1.org/standards/gs1-digital-link) | ⚠️ | — |
+| 56 | NielsenIQ | Connected consumers | en ligne | [nielseniq.com](https://nielseniq.com/global/en/insights/analysis/2023/the-connected-consumer/) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -99,3 +100,4 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [53] Bluetooth SIG : référence publique pour le protocole radio envisagé pour le produit.
 - [54] Connectivity Standards Alliance : interopérabilité et modèle de sécurité applicables à la maison connectée.
 - [55] GS1 : identification et accès aux informations du produit au moyen d’un code.
+- [56] NielsenIQ : éclairage public sur l’adoption des usages liés aux objets connectés.
