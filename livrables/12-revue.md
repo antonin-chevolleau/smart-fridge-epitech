@@ -58,7 +58,7 @@ Détail : [registre des risques](09-risques.md) (6 risques, criticité de 3 à 9
 
 ## 🔁 Adaptations du planning
 
-Le Gantt est passé de la V1 à la V2 avec **12 changements**, chacun relié à sa cause
+Le Gantt est passé de la V1 à la V2 avec **13 changements**, chacun relié à sa cause
 ([Gantt](05-gantt/README.md#-v2--changements-et-causes)). Exemples :
 
 | Cause                        | Ce qui a changé dans le planning                                                           |

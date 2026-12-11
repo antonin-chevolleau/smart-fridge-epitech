@@ -73,7 +73,7 @@ Activités menées **en parallèle** : les 4 études de la découverte ; le prot
 | Jalons externes | CRA applicable le 11/12/2027 : jalon dans le Gantt. Data Act : déjà applicable aux produits mis sur le marché depuis le 12/09/2026, donc contrainte de conception et pas jalon | [13], [14]           |
 | Staffing        | Le Gantt indique des **rôles** responsables, pas des personnes ni des charges. Les effectifs viendront de T13 à T15                                                            | _hypothèse d'équipe_ |
 | % réalisé       | Au 29/11/2026, d'après `planning.md` : terminé = 100 %, en cours = 50 %, à faire = 0 %                                                                                         | _hypothèse d'équipe_ |
-| Marges          | Aucune marge explicite en V1 : les retours en arrière de la feuille de route (E2, E4) décaleraient G1                                                                          | _hypothèse d'équipe_ |
+| Marges          | **V1** : aucune marge explicite, les retours en arrière de la feuille de route (E2, E4) décaleraient G1. **V2** : marge de **1 mois** par jalon G1, G2 et G3, soit **3 mois au total (10 % de 30 mois)**, hors calendrier : l'horizon engagé reste 30 mois, le plafond est 33 mois | _hypothèse d'équipe_ |
 
 ## 🧪 Phase pilote
 
@@ -88,9 +88,9 @@ Le cadrage confie au Gantt la durée et les critères de la phase pilote (jalon 
 
 ## 🔁 V2 : changements et causes
 
-La V2 met le Gantt en cohérence avec les documents produits depuis la V1, comme le demande le sujet. **12
+La V2 met le Gantt en cohérence avec les documents produits depuis la V1, comme le demande le sujet. **13
 changements**, tous faits dans `gantt.xlsx` ; chacun est relié à sa cause. Les lignes ajoutées forment la phase
-**7** du tableur (lignes 7.1 à 7.12, en orange sur l'export).
+**7** du tableur (lignes 7.1 à 7.15, en orange sur l'export).
 
 | #   | Ligne(s)               | Changement                                                                                      | Cause                                          |
 | --- | ---------------------- | ----------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -106,20 +106,22 @@ changements**, tous faits dans `gantt.xlsx` ; chacun est relié à sa cause. Les
 | 10  | **7.7**                | Commande des composants électroniques, 4 mois (délai de 3 à 6 mois), après 3.1                  | Ressources, ligne 5, risque R5                 |
 | 11  | **7.8 à 7.11**         | Un jalon de **financement de tranche** par décision : G0 (195 à 425 k€), G1, G2, G3             | [Budget](../08-budget.md)                      |
 | 12  | **7.12**               | Revue du registre des risques à chaque jalon                                                    | [Risques](../09-risques.md)                    |
+| 13  | **7.13 à 7.15**        | **Marge explicite** : glissement toléré de 1 mois par jalon G1, G2 et G3 (3 mois au total), non incluse dans les dates | Évaluation du dossier : aucune marge en V1 |
 
 **Sans changement** : l'outillage (4 à 6 mois de délai, ressource 9) est déjà couvert par 4.1, qui dure 6 mois, et
 l'adaptation de la ligne (ressource 10) par la même tâche. Les notes au board (6.3 à 6.6) et le mail de lancement
 (6.2) existaient déjà : ils couvrent la préparation des communications.
 
 Les délais sont des hypothèses d'équipe, à confirmer en E1. Les nouvelles lignes démarrent en parallèle de tâches
-existantes et ne décalent donc aucun jalon ; si un délai se révélait plus long que prévu, G2 glisserait d'autant.
+existantes et ne décalent donc aucun jalon ; si un délai se révélait plus long que prévu, G2 glisserait d'autant,
+dans la limite de la marge de 1 mois (changement 13). Au-delà, la décision de décaler revient au comité de pilotage.
 
 ## 📓 Journal des révisions
 
 | Version | Date       | Changements                                                              | Raison                                                                                   | Lien                              |
 | ------- | ---------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | --------------------------------- |
 | V1      | 29/11/2026 | Première version : phases, durées, jalons, hypothèses                    | Durées tirées du cadrage (T07), phases et jalons de la feuille de route (T09)            | [gantt-v1.pdf](gantt-v1.pdf)      |
-| V2      | 11/12/2026 | 12 changements : rôles, délais des ressources, jalons de financement, risques (phase 7 du tableur) | Personas (T13, T14), liste des ressources (T15), budget (T17), risques (T18) | [gantt-v2.pdf](gantt-v2.pdf), [détail](#-v2--changements-et-causes) |
+| V2      | 11/12/2026 | 13 changements : rôles, délais des ressources, jalons de financement, risques, marge (phase 7 du tableur) | Personas (T13, T14), liste des ressources (T15), budget (T17), risques (T18) | [gantt-v2.pdf](gantt-v2.pdf), [détail](#-v2--changements-et-causes) |
 
 ## 📚 Sources
 
