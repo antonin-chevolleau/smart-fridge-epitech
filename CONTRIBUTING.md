@@ -52,14 +52,14 @@ livrable a plusieurs fichiers (Gantt, revue). Le fichier est créé par la premi
 | `02-plan-de-recherche.md`                         | T08                                        |
 | `03-feuille-de-route.md`                          | T09                                        |
 | `04-pmp.md`                                       | T21, T12 (section stratégie de production) |
-| `05-gantt/` (`gantt.xlsx`, `journal.md`, exports) | T10, T11, T20                              |
-| `06-personas.md` (+ export `.pdf`)                | T13, T14, T27                              |
+| `05-gantt/` (`gantt.xlsx`, exports, révisions)    | T10, T11, T20                              |
+| `06-personas.md`                                  | T13, T14                                   |
 | `07-ressources.md`                                | T15                                        |
-| `08-budget.xlsx`                                  | T16, T17                                   |
+| `08-budget.md`                                    | T16, T17                                   |
 | `09-risques.md`                                   | T18, T19                                   |
 | `10-communication-interne.md`                     | T22                                        |
 | `11-communication-executive.md`                   | T23                                        |
-| `12-revue/` (slides)                              | T28                                        |
+| `12-revue.md`                                     | T26                                        |
 
 Hors livrables : l'organisation de l'équipe (T01–T04, T24 journal des difficultés) va dans
 [`planning.md`](planning.md), les documents d'Epitech restent dans `sujet/` sans modification.
