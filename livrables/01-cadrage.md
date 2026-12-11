@@ -358,3 +358,9 @@ La veille ajoute quatre références officielles au registre : écoconception et
 [23][26], cybersécurité des objets connectés grand public [24], et enjeux de confidentialité des objets connectés
 [25]. Ces références deviennent des contraintes à vérifier dans les études T08 et dans le futur PMP ; elles ne
 constituent pas encore une preuve de faisabilité ou de conformité du produit.
+## Hypothèse de marché à vérifier
+
+> **Hypothèse provisoire — T06/T08 :** les foyers urbains de 2 à 4 personnes équipés d'un smartphone pourraient
+> constituer le premier segment à interroger, car les fonctions de suivi des stocks et d'alertes semblent y avoir
+> une utilité potentielle. Cette formulation n'est pas une conclusion de marché : elle doit être testée par des
+> entretiens et comparée à d'autres segments, notamment les personnes seules et les familles nombreuses.
