@@ -87,3 +87,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [49] EUR-Lex : protection des données intégrée dès la conception et appliquée par défaut.
 | 50 | EUR-Lex | Data Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | ⚠️ | — |
 - [50] EUR-Lex : accès aux données générées par les appareils connectés et partage de celles-ci.
+| 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
+- [51] ISO : cadre pour un système de management de la sécurité de l’information.
