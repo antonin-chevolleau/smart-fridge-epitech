@@ -352,3 +352,9 @@ sont ceux du [registre des sources](../sources/README.md).
 | Fixer la durée et les critères de la phase pilote               | Antonin      | Gantt (T10)                 |
 | Chiffrer le coût récurrent du cloud, la VAN et le ROI           | TK + Antonin | budget (T17)                |
 | Trancher la proposition de valeur : confort ou fiabilité        | —            | recherche utilisateur (T08) |
+### Mise à jour de la veille réglementaire et technique
+
+La veille ajoute quatre références officielles au registre : écoconception et étiquette énergie des réfrigérateurs
+[23][26], cybersécurité des objets connectés grand public [24], et enjeux de confidentialité des objets connectés
+[25]. Ces références deviennent des contraintes à vérifier dans les études T08 et dans le futur PMP ; elles ne
+constituent pas encore une preuve de faisabilité ou de conformité du produit.
