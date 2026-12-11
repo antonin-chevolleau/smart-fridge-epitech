@@ -54,6 +54,8 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 38 | EDPB | Guidelines 3/2019 | en ligne | [www.edpb.europa.eu](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video-devices_en) | ⚠️ | — |
 | 39 | CNIL | Guide de la sécurité des données personnelles | en ligne | [www.cnil.fr](https://www.cnil.fr/fr/securite-des-donnees) | ⚠️ | — |
 | 40 | ANSSI | Recommandations relatives à l’authentification | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe) | ⚠️ | — |
+| 41 | ADEME | Gaspillage alimentaire | en ligne | [agirpourlatransition.ademe.fr](https://agirpourlatransition.ademe.fr/particuliers/conso/alimentation/gaspillage-alimentaire) | ⚠️ | — |
+| 42 | FAO | Food loss and waste | en ligne | [www.fao.org](https://www.fao.org/platform-food-loss-waste/en/) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -69,3 +71,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [38] EDPB : principes du RGPD pertinents pour les capteurs et caméras domestiques.
 - [39] CNIL : mesures techniques et organisationnelles destinées à assurer la sécurité.
 - [40] ANSSI : exigences d’authentification applicables au compte utilisateur.
+- [41] ADEME : contexte français et leviers permettant de réduire le gaspillage.
+- [42] FAO : définitions et ressources internationales consacrées aux pertes alimentaires.
