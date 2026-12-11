@@ -81,3 +81,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [46] INSEE : structure des ménages pour segmenter les usages liés au produit.
 | 47 | Commission européenne | Right to repair | en ligne | [commission.europa.eu](https://commission.europa.eu/law/law-topic/consumer-protection-law/consumer-contract-law/representation-and-guarantees-consumers_en) | ⚠️ | — |
 - [47] Commission européenne : réparabilité des produits et information des consommateurs.
+| 48 | Commission européenne | Energy label | en ligne | [energy-efficient-products.ec.europa.eu](https://energy-efficient-products.ec.europa.eu/ecodesign-and-energy-label/understanding-energy-label_en) | ⚠️ | — |
+- [48] Commission européenne : information sur la performance énergétique et comparaison des appareils.
