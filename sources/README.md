@@ -65,6 +65,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 49 | EUR-Lex | Data Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | ⚠️ | — |
 | 50 | EUR-Lex | Cyber Resilience Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) | ⚠️ | — |
 | 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
+| 52 | ISO | ISO/IEC 27402 IoT security | en ligne | [www.iso.org](https://www.iso.org/standard/80375.html) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -91,3 +92,4 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [49] EUR-Lex : accès aux données générées par les appareils connectés et partage de celles-ci.
 - [50] EUR-Lex : obligations européennes en matière de cybersécurité des produits numériques.
 - [51] ISO : cadre pour un système de management de la sécurité de l’information.
+- [52] ISO : exigences et recommandations de sécurité applicables aux produits IoT.
