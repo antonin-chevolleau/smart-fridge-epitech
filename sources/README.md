@@ -85,3 +85,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [48] Commission européenne : information sur la performance énergétique et comparaison des appareils.
 | 49 | EUR-Lex | RGPD, article 25 | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj#d1e2238-1-1) | ⚠️ | — |
 - [49] EUR-Lex : protection des données intégrée dès la conception et appliquée par défaut.
+| 50 | EUR-Lex | Data Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | ⚠️ | — |
+- [50] EUR-Lex : accès aux données générées par les appareils connectés et partage de celles-ci.
