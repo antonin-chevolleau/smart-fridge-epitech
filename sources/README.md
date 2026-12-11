@@ -46,6 +46,8 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 30 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
 | 31 | NIST | NISTIR 8259A | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259A) | ⚠️ | — |
 | 32 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
+| 33 | ENISA | Threat Landscape | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024) | ⚠️ | — |
+| 34 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -53,3 +55,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [30] NIST : considérations de cybersécurité destinées aux fabricants d’objets IoT.
 - [31] NIST : capacités de sécurité de référence applicables aux appareils IoT grand public.
 - [32] ENISA : mesures de gestion des cyber-risques adaptées aux PME.
+- [33] ENISA : panorama public des menaces et des tendances européennes.
+- [34] OWASP : catégories de vulnérabilités à prendre en compte dans l’analyse du produit.
