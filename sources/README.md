@@ -93,3 +93,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [52] ISO : exigences et recommandations de sécurité applicables aux produits IoT.
 | 53 | Bluetooth SIG | Core Specification | en ligne | [www.bluetooth.com](https://www.bluetooth.com/specifications/specs/core-specification-5-4/) | ⚠️ | — |
 - [53] Bluetooth SIG : référence publique pour le protocole radio envisagé pour le produit.
+| 54 | Connectivity Standards Alliance | Matter | en ligne | [csa-iot.org](https://csa-iot.org/all-solutions/matter/) | ⚠️ | — |
+- [54] Connectivity Standards Alliance : interopérabilité et modèle de sécurité applicables à la maison connectée.
