@@ -21,22 +21,22 @@ direction veut savoir :
 ## 📦 Livrables
 
 Chaque livrable a son fichier dans [`livrables/`](livrables/), numéroté comme dans le sujet. Les fichiers sont
-créés au fil des tâches : un nom sans lien n'existe pas encore.
+créés au fil des tâches : un nom sans lien n'existe pas encore (ici, les personas : branche à fusionner).
 
-| #   | Livrable                        | Phase   | Fichier                                                      | Statut      |
-| --- | ------------------------------- | ------- | ------------------------------------------------------------ | ----------- |
-| 1   | Document de cadrage             | Cadrage | [`01-cadrage.md`](livrables/01-cadrage.md)                   | 📝 En cours |
-| 2   | Plan de recherche               | Cadrage | `02-plan-de-recherche.md`                                    | ⬜ À faire  |
-| 3   | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md) | 📝 En cours |
-| 4   | PMP — document maître           | PMP     | `04-pmp.md`                                                  | ⬜ À faire  |
-| 5   | Diagramme de Gantt              | PMP     | [`05-gantt/`](livrables/05-gantt/README.md)                  | 📝 En cours |
-| 6   | Profils et compétences          | PMP     | `06-personas.md`                                             | ⬜ À faire  |
-| 7   | Liste de ressources             | PMP     | `07-ressources.md`                                           | ⬜ À faire  |
-| 8   | Proposition de budget           | PMP     | `08-budget.xlsx`                                             | ⬜ À faire  |
-| 9   | Registre des risques            | PMP     | `09-risques.md`                                              | ⬜ À faire  |
-| 10  | Communication interne           | PMP     | `10-communication-interne.md`                                | ⬜ À faire  |
-| 11  | Communication exécutive         | PMP     | `11-communication-executive.md`                              | ⬜ À faire  |
-| 12  | Revue de groupe                 | Rendu   | `12-revue/`                                                  | ⬜ À faire  |
+| #  | Livrable                        | Phase   | Fichier                                                                    | Statut     |
+| -- | ------------------------------- | ------- | -------------------------------------------------------------------------- | ---------- |
+| 1  | Document de cadrage             | Cadrage | [`01-cadrage.md`](livrables/01-cadrage.md)                                 | 📝 En cours |
+| 2  | Plan de recherche               | Cadrage | [`02-plan-de-recherche.md`](livrables/02-plan-de-recherche.md)             | 📝 En cours |
+| 3  | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md)               | 📝 En cours |
+| 4  | PMP — document maître           | PMP     | [`04-pmp.md`](livrables/04-pmp.md)                                         | 📝 En cours |
+| 5  | Diagramme de Gantt              | PMP     | [`05-gantt/`](livrables/05-gantt/README.md)                                | 📝 En cours |
+| 6  | Profils et compétences          | PMP     | `06-personas.md`                                                           | ⬜ À faire  |
+| 7  | Liste de ressources             | PMP     | [`07-ressources.md`](livrables/07-ressources.md)                           | 📝 En cours |
+| 8  | Proposition de budget           | PMP     | [`08-budget.md`](livrables/08-budget.md)                                   | 📝 En cours |
+| 9  | Registre des risques            | PMP     | [`09-risques.md`](livrables/09-risques.md)                                 | 📝 En cours |
+| 10 | Communication interne           | PMP     | [`10-communication-interne.md`](livrables/10-communication-interne.md)     | 📝 En cours |
+| 11 | Communication exécutive         | PMP     | [`11-communication-executive.md`](livrables/11-communication-executive.md) | 📝 En cours |
+| 12 | Revue de groupe                 | Rendu   | [`12-revue.md`](livrables/12-revue.md)                                     | 📝 En cours |
 
 ## 🗺️ Démarche
 
@@ -71,7 +71,7 @@ Epitech).
 ## 🚀 Avancement
 
 - [x] Organisation : découpage, estimation et planning (validés par l'équipe)
-- [ ] Phase 1 : cadrage (documents de cadrage, plan de recherche, feuille de route)
-- [ ] Phase 2 : PMP et documents de support
-- [ ] Communications interne et exécutive
-- [ ] Revue de groupe
+- [ ] Phase 1 : cadrage rédigé (cadrage, plan de recherche, feuille de route), en relecture
+- [ ] Phase 2 : PMP et documents de support rédigés, personas à fusionner
+- [ ] Communications interne et exécutive rédigées, en relecture
+- [ ] Revue de groupe rédigée, écueils à valider par l'équipe
