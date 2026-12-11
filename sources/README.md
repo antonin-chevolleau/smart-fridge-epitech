@@ -48,6 +48,8 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 32 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
 | 33 | ENISA | Threat Landscape | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024) | ⚠️ | — |
 | 34 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
+| 35 | CISA | Securing Internet of Things Devices | en ligne | [www.cisa.gov](https://www.cisa.gov/topics/internet-things) | ⚠️ | — |
+| 36 | FTC | Internet of Things report | en ligne | [www.ftc.gov](https://www.ftc.gov/reports/internet-things-privacy-security-era-connected-devices) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -57,3 +59,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [32] ENISA : mesures de gestion des cyber-risques adaptées aux PME.
 - [33] ENISA : panorama public des menaces et des tendances européennes.
 - [34] OWASP : catégories de vulnérabilités à prendre en compte dans l’analyse du produit.
+- [35] CISA : bonnes pratiques publiques pour renforcer la sécurité des appareils connectés.
+- [36] FTC : attentes en matière de protection de la vie privée et de sécurité des produits.
