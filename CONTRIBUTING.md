@@ -52,7 +52,7 @@ livrable a plusieurs fichiers (Gantt, revue). Le fichier est créé par la premi
 | `02-plan-de-recherche.md`                         | T08                                        |
 | `03-feuille-de-route.md`                          | T09                                        |
 | `04-pmp.md`                                       | T21, T12 (section stratégie de production) |
-| `05-gantt/` (`gantt.xlsx`, journal, exports)      | T10, T11, T20                              |
+| `05-gantt/` (`gantt.xlsx`, exports, révisions)    | T10, T11, T20                              |
 | `06-personas.md`                                  | T13, T14                                   |
 | `07-ressources.md`                                | T15                                        |
 | `08-budget.md`                                    | T16, T17                                   |
