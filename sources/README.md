@@ -53,3 +53,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 33 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
 - [32] NIST : capacités de sécurité de référence applicables aux appareils IoT grand public.
 - [33] ENISA : mesures de gestion des cyber-risques adaptées aux PME.
+| 34 | ENISA | Threat Landscape | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024) | ⚠️ | — |
+| 35 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
+- [34] ENISA : panorama public des menaces et des tendances européennes.
+- [35] OWASP : catégories de vulnérabilités à prendre en compte dans l’analyse du produit.
