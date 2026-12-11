@@ -21,7 +21,7 @@ direction veut savoir :
 ## 📦 Livrables
 
 Chaque livrable a son fichier dans [`livrables/`](livrables/), numéroté comme dans le sujet. Les fichiers sont
-créés au fil des tâches : un nom sans lien n'existe pas encore (ici, les personas : branche à fusionner).
+créés au fil des tâches : un nom sans lien n'existe pas encore.
 
 | #  | Livrable                        | Phase   | Fichier                                                                    | Statut     |
 | -- | ------------------------------- | ------- | -------------------------------------------------------------------------- | ---------- |
@@ -30,7 +30,7 @@ créés au fil des tâches : un nom sans lien n'existe pas encore (ici, les pers
 | 3  | Feuille de route de haut niveau | Cadrage | [`03-feuille-de-route.md`](livrables/03-feuille-de-route.md)               | 📝 En cours |
 | 4  | PMP — document maître           | PMP     | [`04-pmp.md`](livrables/04-pmp.md)                                         | 📝 En cours |
 | 5  | Diagramme de Gantt              | PMP     | [`05-gantt/`](livrables/05-gantt/README.md)                                | 📝 En cours |
-| 6  | Profils et compétences          | PMP     | `06-personas.md`                                                           | ⬜ À faire  |
+| 6  | Profils et compétences          | PMP     | [`06-personas.md`](livrables/06-personas.md)                               | 📝 En cours |
 | 7  | Liste de ressources             | PMP     | [`07-ressources.md`](livrables/07-ressources.md)                           | 📝 En cours |
 | 8  | Proposition de budget           | PMP     | [`08-budget.md`](livrables/08-budget.md)                                   | 📝 En cours |
 | 9  | Registre des risques            | PMP     | [`09-risques.md`](livrables/09-risques.md)                                 | 📝 En cours |
@@ -71,7 +71,7 @@ Epitech).
 ## 🚀 Avancement
 
 - [x] Organisation : découpage, estimation et planning (validés par l'équipe)
-- [ ] Phase 1 : cadrage rédigé (cadrage, plan de recherche, feuille de route), en relecture
-- [ ] Phase 2 : PMP et documents de support rédigés, personas à fusionner
-- [ ] Communications interne et exécutive rédigées, en relecture
-- [ ] Revue de groupe rédigée, écueils à valider par l'équipe
+- [x] Phase 1 : cadrage rédigé (cadrage, plan de recherche, feuille de route)
+- [x] Phase 2 : PMP et documents de support rédigés
+- [x] Communications interne et exécutive rédigées
+- [ ] Revue de groupe rédigée, écueils à valider par l'équipe (relecture croisée T26 à faire)
