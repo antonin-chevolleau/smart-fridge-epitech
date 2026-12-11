@@ -44,8 +44,12 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 +
 | 29 | ANSSI | Sécurité des objets connectés | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/les-objets-connectes) | ⚠️ | — |
 | 30 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
+| 31 | NIST | NISTIR 8259A | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259A) | ⚠️ | — |
+| 32 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
 - [29] ANSSI : recommandations de sécurité applicables au réfrigérateur connecté.
 - [30] NIST : considérations de cybersécurité destinées aux fabricants d’objets IoT.
+- [31] NIST : capacités de sécurité de référence applicables aux appareils IoT grand public.
+- [32] ENISA : mesures de gestion des cyber-risques adaptées aux PME.
