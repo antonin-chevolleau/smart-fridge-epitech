@@ -77,3 +77,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [44] UNEP : données comparables relatives au gaspillage alimentaire des ménages.
 | 45 | Eurostat | Household consumption by purpose | en ligne | [ec.europa.eu](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_consumption_by_purpose) | ⚠️ | — |
 - [45] Eurostat : contexte statistique européen concernant les dépenses alimentaires.
+| 46 | INSEE | Ménages et familles | en ligne | [www.insee.fr](https://www.insee.fr/fr/statistiques/2381488) | ⚠️ | — |
+- [46] INSEE : structure des ménages pour segmenter les usages liés au produit.
