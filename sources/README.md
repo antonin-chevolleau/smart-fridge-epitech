@@ -83,3 +83,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [47] Commission européenne : réparabilité des produits et information des consommateurs.
 | 48 | Commission européenne | Energy label | en ligne | [energy-efficient-products.ec.europa.eu](https://energy-efficient-products.ec.europa.eu/ecodesign-and-energy-label/understanding-energy-label_en) | ⚠️ | — |
 - [48] Commission européenne : information sur la performance énergétique et comparaison des appareils.
+| 49 | EUR-Lex | RGPD, article 25 | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj#d1e2238-1-1) | ⚠️ | — |
+- [49] EUR-Lex : protection des données intégrée dès la conception et appliquée par défaut.
