@@ -69,3 +69,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 41 | ANSSI | Recommandations relatives à l’authentification | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe) | ⚠️ | — |
 - [40] CNIL : mesures techniques et organisationnelles destinées à assurer la sécurité.
 - [41] ANSSI : exigences d’authentification applicables au compte utilisateur.
+| 42 | ADEME | Gaspillage alimentaire | en ligne | [agirpourlatransition.ademe.fr](https://agirpourlatransition.ademe.fr/particuliers/conso/alimentation/gaspillage-alimentaire) | ⚠️ | — |
+| 43 | FAO | Food loss and waste | en ligne | [www.fao.org](https://www.fao.org/platform-food-loss-waste/en/) | ⚠️ | — |
+- [42] ADEME : contexte français et leviers permettant de réduire le gaspillage.
+- [43] FAO : définitions et ressources internationales consacrées aux pertes alimentaires.
