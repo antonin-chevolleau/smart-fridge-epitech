@@ -58,6 +58,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 42 | FAO | Food loss and waste | en ligne | [www.fao.org](https://www.fao.org/platform-food-loss-waste/en/) | ⚠️ | — |
 | 43 | UNEP | Food Waste Index Report 2024 | en ligne | [www.unep.org](https://www.unep.org/resources/publication/food-waste-index-report-2024) | ⚠️ | — |
 | 44 | Eurostat | Household consumption by purpose | en ligne | [ec.europa.eu](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_consumption_by_purpose) | ⚠️ | — |
+| 45 | INSEE | Ménages et familles | en ligne | [www.insee.fr](https://www.insee.fr/fr/statistiques/2381488) | ⚠️ | — |
 
 ## Usage des sources 29 à 56
 
@@ -77,3 +78,4 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [42] FAO : définitions et ressources internationales consacrées aux pertes alimentaires.
 - [43] UNEP : données comparables relatives au gaspillage alimentaire des ménages.
 - [44] Eurostat : contexte statistique européen concernant les dépenses alimentaires.
+- [45] INSEE : structure des ménages pour segmenter les usages liés au produit.
