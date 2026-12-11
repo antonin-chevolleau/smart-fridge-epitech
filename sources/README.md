@@ -41,3 +41,11 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 26 | Commission européenne | Écoconception : appareils de réfrigération et règlements applicables | en ligne | [single-market-economy.ec.europa.eu](https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/ecodesign_en) | ✅ vérifiée | [`01-cadrage.md`](../livrables/01-cadrage.md) |
 | 27 | CNIL | Objets connectés : n'oubliez pas de les sécuriser ! | en ligne | [cnil.fr](https://cnil.fr/fr/objets-connectes-noubliez-pas-de-les-securiser) | ✅ vérifiée | [`01-cadrage.md`](../livrables/01-cadrage.md) |
 | 28 | Commission européenne | Cyber Resilience Act : obligations et calendrier | en ligne | [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) | ✅ vérifiée | [`09-risques.md`](../livrables/09-risques.md) |
++
+| 29 | ANSSI | Sécurité des objets connectés | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/les-objets-connectes) | ⚠️ | — |
+| 30 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
+
+## Usage des sources 29 à 56
+
+- [29] ANSSI : recommandations de sécurité applicables au réfrigérateur connecté.
+- [30] NIST : considérations de cybersécurité destinées aux fabricants d’objets IoT.
