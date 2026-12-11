@@ -97,3 +97,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [54] Connectivity Standards Alliance : interopérabilité et modèle de sécurité applicables à la maison connectée.
 | 55 | GS1 | Digital Link standard | en ligne | [www.gs1.org](https://www.gs1.org/standards/gs1-digital-link) | ⚠️ | — |
 - [55] GS1 : identification et accès aux informations du produit au moyen d’un code.
+| 56 | NielsenIQ | Connected consumers | en ligne | [nielseniq.com](https://nielseniq.com/global/en/insights/analysis/2023/the-connected-consumer/) | ⚠️ | — |
+- [56] NielsenIQ : éclairage public sur l’adoption des usages liés aux objets connectés.
