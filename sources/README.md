@@ -57,3 +57,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 35 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
 - [34] ENISA : panorama public des menaces et des tendances européennes.
 - [35] OWASP : catégories de vulnérabilités à prendre en compte dans l’analyse du produit.
+| 36 | CISA | Securing Internet of Things Devices | en ligne | [www.cisa.gov](https://www.cisa.gov/topics/internet-things) | ⚠️ | — |
+| 37 | FTC | Internet of Things report | en ligne | [www.ftc.gov](https://www.ftc.gov/reports/internet-things-privacy-security-era-connected-devices) | ⚠️ | — |
+- [36] CISA : bonnes pratiques publiques pour renforcer la sécurité des appareils connectés.
+- [37] FTC : attentes en matière de protection de la vie privée et de sécurité des produits.
