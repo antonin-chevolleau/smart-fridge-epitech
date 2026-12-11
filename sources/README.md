@@ -42,3 +42,10 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 27 | Eurostat | Labour cost levels by NACE Rev. 2 activity (lc_lci_lev) : coût horaire du travail, France 2024 : 43,4 € (ensemble) et 45,7 € (industrie manufacturière) | 2024 | [ec.europa.eu](https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table?lang=en) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) · [`11-communication-executive.md`](../livrables/11-communication-executive.md) · [`12-revue.md`](../livrables/12-revue.md) |
 | 28 | Amazon Web Services | AWS IoT Core : Pricing (connexion d'un appareil : 0,042 $ par an, région États-Unis Est) | en ligne | [aws.amazon.com](https://aws.amazon.com/iot-core/pricing/) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) |
 | 29 | Eurostat | Mean hourly earnings by sex, occupation and economic activity (earn_ses22_47) : salaire horaire brut en France, 2022 : 20,13 € (toutes catégories), 37,56 € (cadres dirigeants), 26,97 € (professions intellectuelles) | 2022 | [ec.europa.eu](https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_47/default/table?lang=en) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) · [`12-revue.md`](../livrables/12-revue.md) |
+
+## Usage des sources 30 Ã  56
+
+| 30 | ANSSI | Sécurité des objets connectés | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/les-objets-connectes) | ⚠️ | — |
+| 31 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
+- [30] ANSSI : recommandations de sécurité applicables au réfrigérateur connecté.
+- [31] NIST : considérations de cybersécurité destinées aux fabricants d’objets IoT.
