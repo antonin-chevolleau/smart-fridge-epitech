@@ -49,21 +49,24 @@ PC1 (≈ M4) et G1 (≈ M9) de la [feuille de route](03-feuille-de-route.md). Le
 | Rubrique              | Contenu                                                                                                  |
 | --------------------- | -------------------------------------------------------------------------------------------------------- |
 | **Objectifs**         | Vérifier que les briques (capteurs, connectivité, cloud) s'intègrent avec un mode de secours fiable (H6) et que les exigences de conformité peuvent être tenues. |
-| **Méthodes**          | En E2 : revue des briques disponibles et des textes applicables, RED, CRA, Data Act, RGPD [12][13][14][9]. En E5 : démonstrateur du mode de secours, qui doit rester fonctionnel sans réseau et redémarrer après une coupure [8] |
+| **Méthodes**          | En E2 : revue des briques disponibles et des textes applicables, RED, CRA, Data Act, RGPD [12][13][14][9]. En E5 : démonstrateur du mode de secours, qui doit rester fonctionnel sans réseau et redémarrer après une coupure, comme le recommande la norme [8] |
 | **Résultats attendus** | Liste des verrous techniques ; liste des exigences et des essais de conformité à planifier ; verdict sur H6 |
 
 ---
 
 ## 🧮 Calcul des échantillons
 
-**Entretiens, observation, tests de maquettes.** Le Service Manual britannique indique qu'il faut en général de
-4 à 8 participants par tour pour ces méthodes, et de faire plusieurs tours plutôt qu'un seul gros tour [24].
+**Entretiens, observation, tests de maquettes.** Le Service Manual britannique indique qu'il faut en général
+de
+4 à 8 participants par tour pour ces méthodes, et de faire plusieurs tours plutôt qu'un seul gros tour [26].
 Nous retenons 6 par groupe ou par tour, au milieu de cette fourchette _(hypothèse d'équipe)_. Deux groupes
 (foyers de 2 à 4 personnes, personnes seules) donnent 12 entretiens.
 
 **Enquête sur le consentement à payer.** Le même manuel indique qu'il faut des centaines de participants pour
-une enquête [24]. Pour fixer le nombre, on suppose une marge d'erreur de ± 5 points à 95 % de confiance. L'intervalle
-à 95 % vaut l'estimation ± 1,96 erreur type [23]. Avec l'erreur type d'une proportion, √(p(1 − p) / n) _(formule
+une enquête [26]. Pour fixer le nombre, on suppose une marge d'erreur de ± 5 points à 95 % de confiance.
+L'intervalle
+à 95 % vaut l'estimation ± 1,96 erreur type [25]. Avec l'erreur type d'une proportion, √(p(1 − p) / n)
+_(formule
 usuelle de statistique, source non ajoutée)_ :
 
 | Étape                                         | Calcul                                      |
@@ -88,5 +91,5 @@ Numéros du [registre des sources](../sources/README.md) :
 - [14] Commission européenne ; CCPC, _Data Act_
 - [17] K. M. Schmidt et T. H. A. Bijmolt, _Accurately measuring willingness to pay_, 2020
 - [21] GOV.UK, _Service Manual : méthodes de recherche utilisateur_
-- [23] Office for National Statistics, _Uncertainty and how we measure it for our surveys_
-- [24] GOV.UK, _Service Manual : Plan user research for your service_
+- [25] Office for National Statistics, _Uncertainty and how we measure it for our surveys_
+- [26] GOV.UK, _Service Manual : Plan user research for your service_
