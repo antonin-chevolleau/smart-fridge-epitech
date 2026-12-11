@@ -49,3 +49,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 31 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
 - [30] ANSSI : recommandations de sécurité applicables au réfrigérateur connecté.
 - [31] NIST : considérations de cybersécurité destinées aux fabricants d’objets IoT.
+| 32 | NIST | NISTIR 8259A | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259A) | ⚠️ | — |
+| 33 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
+- [32] NIST : capacités de sécurité de référence applicables aux appareils IoT grand public.
+- [33] ENISA : mesures de gestion des cyber-risques adaptées aux PME.
