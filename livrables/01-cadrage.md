@@ -31,12 +31,12 @@ d'équipe)_.
 > ✍️ Antonin · **proposition à valider**, ajoutée le 29/11 : dans PM², la Charte du Projet fixe les objectifs
 > (périmètre, durée, coût, qualité) dès la phase de lancement [1]
 
-| #   | Objectif                                                                                                    | Mesure                                                        | Échéance                                  |
-| --- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ----------------------------------------- |
-| O1  | Remettre au board un dossier qui lui permet de décider du financement de la phase d'études                  | Dossier complet (cadrage, plan de recherche, PMP) remis       | Jalon G0 : 13/12/2026                     |
-| O2  | Confirmer ou infirmer chaque hypothèse à tester (H1 à H7) avant la décision produit                         | Une conclusion par hypothèse, appuyée sur une étude du T08    | Jalon G1 : ≈ M9                           |
-| O3  | En cas de go, lancer en France un réfrigérateur connecté conforme à la réglementation européenne applicable | Déclaration UE de conformité, AIPD réalisée, produit en vente | ≈ 30 mois après G0 _(hypothèse d'équipe)_ |
-| O4  | Garantir que le projet crée de la valeur pour l'entreprise                                                  | Valeur actuelle nette positive / retour sur investissement    | Seuil chiffré en T17                      |
+| #  | Objectif                                                                                                    | Mesure                                                                                                                                    | Échéance                                                                         |
+| -- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| O1 | Remettre au board un dossier qui lui permet de décider du financement de la phase d'études                  | Dossier complet (cadrage, plan de recherche, PMP) remis                                                                                   | Jalon G0 : 13/12/2026                                                            |
+| O2 | Confirmer ou infirmer chaque hypothèse à tester (H1 à H7) avant la décision produit                         | Une conclusion par hypothèse, appuyée sur une étude du T08                                                                                | Jalon G1 : ≈ M9                                                                  |
+| O3 | En cas de go, lancer en France un réfrigérateur connecté conforme à la réglementation européenne applicable | Déclaration UE de conformité, AIPD réalisée, produit en vente, critères de fin de pilote remplis                                          | ≈ 30 mois après G0, **33 mois au plus** (marge de 3 mois) _(hypothèse d'équipe)_ |
+| O4 | Garantir que le projet crée de la valeur pour l'entreprise                                                  | Valeur actuelle nette **positive** ; point mort atteint à **45 000 appareils vendus au plus** [budget](08-budget.md) _(seuil provisoire)_ | VAN calculée avant G1 (T17, étude 2)                                             |
 
 ---
 

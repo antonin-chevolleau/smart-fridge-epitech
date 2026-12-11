@@ -78,6 +78,7 @@ Le projet complet est estimé à **≈ 2,2 à 4,5 M€ sur 30 mois**. Seul le co
 | Sujet                | Règle                                                                                                 |
 | -------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Suivi**            | Un point d'équipe par semaine _(hypothèse d'équipe)_ ; avancement lu dans le Gantt                    |
+| **Marge**            | 1 mois par jalon G1, G2 et G3 (3 mois au total, 10 % de 30 mois), hors calendrier ; au-delà, le comité de pilotage décide _(hypothèse d'équipe)_ |
 | **Risques**          | Registre revu à chaque jalon ; un risque de criticité ≥ 6 est suivi par le comité de pilotage         |
 | **Changements**      | Tout changement de planning, de budget, de ressource ou de risque met à jour les documents touchés, puis le Gantt (nouvelle version dans le journal) |
 | **Traçabilité**      | Chaque modification est lisible dans l'historique des commits du dépôt                                |
