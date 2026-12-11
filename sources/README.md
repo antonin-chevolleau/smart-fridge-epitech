@@ -79,3 +79,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [45] Eurostat : contexte statistique européen concernant les dépenses alimentaires.
 | 46 | INSEE | Ménages et familles | en ligne | [www.insee.fr](https://www.insee.fr/fr/statistiques/2381488) | ⚠️ | — |
 - [46] INSEE : structure des ménages pour segmenter les usages liés au produit.
+| 47 | Commission européenne | Right to repair | en ligne | [commission.europa.eu](https://commission.europa.eu/law/law-topic/consumer-protection-law/consumer-contract-law/representation-and-guarantees-consumers_en) | ⚠️ | — |
+- [47] Commission européenne : réparabilité des produits et information des consommateurs.
