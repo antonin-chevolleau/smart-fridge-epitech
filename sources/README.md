@@ -95,3 +95,5 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 - [53] Bluetooth SIG : référence publique pour le protocole radio envisagé pour le produit.
 | 54 | Connectivity Standards Alliance | Matter | en ligne | [csa-iot.org](https://csa-iot.org/all-solutions/matter/) | ⚠️ | — |
 - [54] Connectivity Standards Alliance : interopérabilité et modèle de sécurité applicables à la maison connectée.
+| 55 | GS1 | Digital Link standard | en ligne | [www.gs1.org](https://www.gs1.org/standards/gs1-digital-link) | ⚠️ | — |
+- [55] GS1 : identification et accès aux informations du produit au moyen d’un code.
