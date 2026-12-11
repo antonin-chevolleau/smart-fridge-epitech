@@ -65,3 +65,7 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 39 | EDPB | Guidelines 3/2019 | en ligne | [www.edpb.europa.eu](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video-devices_en) | ⚠️ | — |
 - [38] ICO : protection des données associées aux produits domestiques connectés.
 - [39] EDPB : principes du RGPD pertinents pour les capteurs et caméras domestiques.
+| 40 | CNIL | Guide de la sécurité des données personnelles | en ligne | [www.cnil.fr](https://www.cnil.fr/fr/securite-des-donnees) | ⚠️ | — |
+| 41 | ANSSI | Recommandations relatives à l’authentification | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe) | ⚠️ | — |
+- [40] CNIL : mesures techniques et organisationnelles destinées à assurer la sécurité.
+- [41] ANSSI : exigences d’authentification applicables au compte utilisateur.
