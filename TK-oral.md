@@ -21,7 +21,7 @@ Je présente :
 
 ### Risque d'adoption
 
-Les utilisateurs peuvent ne pas percevoir assez de valeur pour acheter un appareil plus cher. Le besoin doit donc
+Les utilisateurs peuvent ne pas percevoir assez de valeur pour acheter un appareil plus cher. Le besoin doit donc  
 être vérifié avant d'investir lourdement dans un prototype ou une industrialisation.
 
 **Réponse prévue :** réaliser des entretiens, puis un questionnaire, afin de comparer les irritants, les fonctions
