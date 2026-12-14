@@ -80,6 +80,7 @@ Le Gantt est passé de la V1 à la V2 avec **13 changements**, chacun relié à 
 | La valeur de la fiabilité (H2) n'est pas démontrée : les attaques citées visaient des installations professionnelles | Le cadrage ne tranche pas entre « confort » et « fiabilité » ; c'est le rôle de l'étude 1 |
 | Peu de prix publics fiables pour un projet de ce type                   | Coût du travail sourcé ; autres lignes marquées « hypothèse d'équipe » avec leur calcul   |
 | Sources de consultants ou de cabinets, hors de nos règles de sourcing   | Retrait de ces sources, qui ne sont qu'un appui                                           |
+| Les fonctions les plus attractives (caméra intérieure, suivi des aliments) peuvent révéler des données sensibles (santé, convictions religieuses) | Caméra reportée au nom de la minimisation des données ; AIPD prévue avant la mise en service ([cadrage](01-cadrage.md)) |
 
 ## 🚧 Limites
 
@@ -98,3 +99,4 @@ Numéros du [registre des sources](../sources/README.md) :
   étiquette énergie_
 - [17] Schmidt et Bijmolt, _Accurately measuring willingness to pay_, 2020
 - [27] Eurostat, _Labour cost levels_, 2024
+- [29] Eurostat, _Mean hourly earnings_, 2022

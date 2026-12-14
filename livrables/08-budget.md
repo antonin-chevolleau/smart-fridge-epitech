@@ -61,7 +61,7 @@ effectif haut × 8 600 €.
 | B1  | Équipe projet                   | R    | 1 033    | 1 651     | Tableau ci-dessus                                                              | P2 à P5 | [27], [29]     |
 | B2  | Études de recherche             | P    | 10       | 30        | 400 répondants × 15 à 30 € ≈ 6 à 12 k€ ; 24 participants (entretiens, tests) × 50 à 100 € ≈ 1 à 3 k€ ; prestataire de recrutement et outil d'enquête | P2 | _hypothèse d'équipe_ |
 | B3  | Prototypes                      | P    | 60       | 240       | 3 à 6 prototypes × 20 000 à 40 000 €                                           | P3    | _hypothèse d'équipe_ |
-| B4  | Développement logiciel (application et cloud) par prestataire | P | 150 | 400   | Hybride retenu au cadrage : logiciel en interne ou par un prestataire          | P3    | _hypothèse d'équipe_ |
+| B4  | Développement logiciel (application et cloud) | P | 150 | 400   | Hybride retenu au cadrage : logiciel en interne ou par un prestataire          | P3    | _hypothèse d'équipe_ |
 | B5  | Essais de conformité            | P    | 50       | 150       | Campagne en laboratoire (RED, écoconception, étiquette énergie) + dossier CRA  | P3    | _hypothèse d'équipe_ |
 | B6  | Outillage et industrialisation  | P    | 300      | 800       | Cartes électroniques, pièces, adaptation de la ligne d'assemblage              | P4    | _hypothèse d'équipe_ |
 | B7  | Présérie et pilote              | P    | 100      | 180       | 200 appareils × 500 à 900 € de coût de revient                                 | P4, P5 | _hypothèse d'équipe_ |
