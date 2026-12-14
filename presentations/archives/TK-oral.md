@@ -134,8 +134,8 @@ puis mettre à jour le registre des risques et la décision go/no-go.
 
 ## Sources et documents à relire
 
-- [Document de revue](livrables/12-revue.md) : risques, écueils et limites.
-- [Registre des risques](livrables/09-risques.md) : probabilité, impact et atténuation.
-- [Plan de recherche](livrables/02-plan-de-recherche.md) : méthodes pour vérifier les hypothèses.
-- [Document de cadrage](livrables/01-cadrage.md) : hypothèses, périmètre et critères go/no-go.
-- Sources [8], [9], [10], [11], [17], [25], [27] et [29] dans le [registre des sources](sources/README.md).
+- [Document de revue](../../livrables/12-revue.md) : risques, écueils et limites.
+- [Registre des risques](../../livrables/09-risques.md) : probabilité, impact et atténuation.
+- [Plan de recherche](../../livrables/02-plan-de-recherche.md) : méthodes pour vérifier les hypothèses.
+- [Document de cadrage](../../livrables/01-cadrage.md) : hypothèses, périmètre et critères go/no-go.
+- Sources [8], [9], [10], [11], [17], [25], [27] et [29] dans le [registre des sources](../../sources/README.md).
