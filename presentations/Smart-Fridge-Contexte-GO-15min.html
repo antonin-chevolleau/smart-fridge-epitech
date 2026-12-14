@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Fridge · Présentation du projet</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081729;color:#10233e;font-family:"Segoe UI",Arial,sans-serif;display:grid;place-items:center;height:100dvh;overflow:hidden}
+main{width:min(100vw,177.7778dvh);aspect-ratio:16/9;container-type:inline-size;position:relative;background:#edf6fb;overflow:hidden}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header,footer{position:absolute;left:5%;right:5%;z-index:3;font-size:1.12cqw}
+header{top:5%}footer{bottom:3.4%;gap:1.7cqw}
+.brand{font-size:1.5cqw;font-weight:700;letter-spacing:-.05em;display:flex;gap:.7cqw;align-items:center}
+.brand svg{width:2.55cqw}
+button,select{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:.5cqw;border-radius:.6cqw}
+button:hover,select:hover{background:#0085ff19}button:disabled{opacity:.3;cursor:default}
+button:focus-visible,select:focus-visible{outline:2px solid #009afa}
+select{font-weight:600}option{color:#10233e;background:white}
+nav{display:flex;align-items:center;gap:.6cqw}
+nav button{width:3cqw;height:3cqw;display:grid;place-items:center}
+nav svg{width:1.6cqw;height:1.6cqw;fill:none;stroke:currentColor;stroke-width:1.75}
+#next{background:#0861ed;color:white;border-radius:50%}
+#count{font-variant-numeric:tabular-nums;font-weight:600}
+#rail{flex:1;display:flex;gap:.32cqw}
+#rail button{flex:1;padding:1cqw 0}
+#rail button:before{content:"";display:block;height:.23cqw;background:currentColor;opacity:.17}
+#rail .past:before{background:#208aff;opacity:1}
+article{position:absolute;inset:0;background:radial-gradient(ellipse at 82% 55%,#c2e6ff,transparent 55%),linear-gradient(115deg,#fcfdff,#e1f1ff);display:grid;align-items:center;grid-template-columns:49% 46%;gap:5%;padding:6% 5%}
+.dark{color:white;background:#091c38}
+.dark article{background:radial-gradient(ellipse at 85% 50%,#143f73,transparent 57%),#091c38}
+.copy{position:relative;z-index:1}
+small{font-size:1.05cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#065cce}
+.dark small,.dark em,.dark b{color:#76e2ff}
+h1{font-size:4.7cqw;line-height:1.02;letter-spacing:-.059em;margin:1.6cqw 0 2cqw;text-wrap:balance}
+em,b{font-style:normal;color:#075ee4}
+p{font-size:1.75cqw;line-height:1.38;margin:0;max-width:39cqw;text-wrap:pretty}
+.cover h1{font-size:9.2cqw;line-height:.9;letter-spacing:-.078em}
+.credits{margin-top:2.5cqw;font-size:1.2cqw;font-weight:600}
+.art{position:relative}
+.product{width:51cqw;margin-left:-6cqw;display:block}
+figure{margin:0}
+figcaption{font-size:1.12cqw;opacity:.85;margin-top:1.6cqw}
+.big{font-size:5.25cqw;letter-spacing:-.06em;line-height:1.12;font-weight:700}
+.item{border-top:1px solid #6584a764;padding:1.35cqw 0;font-size:1.48cqw;line-height:1.35}
+.item b{display:block;font-size:2cqw;letter-spacing:-.035em;margin-bottom:.3cqw}
+.item strong{font-size:1.85cqw}
+.track{height:.85cqw;background:#7392ad38;border-radius:1cqw;margin:.8cqw 0}
+.bar{background:linear-gradient(90deg,#0066f5,#23c8f1);border-radius:1cqw;height:100%;transform-origin:left}
+.axis{display:flex;gap:1.6cqw;align-items:center;font-size:1.5cqw;position:relative;height:5.6cqw}
+.axis:before{content:"";position:absolute;left:.51cqw;top:-50%;height:100%;width:.15cqw;background:#51bafa}
+.axis:first-child:before{display:none}
+.axis i{width:1.2cqw;height:1.2cqw;background:#45caff;border-radius:50%;box-shadow:0 0 0 .45cqw #45caff27;z-index:1}
+.axis b{width:10cqw}
+aside{position:absolute;inset:auto 5% 12%;z-index:4;padding:2cqw 3cqw;background:#081932;color:white;border-radius:1cqw;box-shadow:0 1cqw 5cqw #0004;font-size:1.55cqw;line-height:1.45;border:1px solid #7192b1}
+aside div{color:#85dfff;font-size:1.1cqw;margin-bottom:.8cqw}
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;transform:translateY(1.7cqw)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes signal{from{opacity:.1;transform:scale(.6)}}
+@keyframes sweep{from{stroke-dashoffset:95}}
+@media screen and (prefers-reduced-motion:no-preference){
+.copy>* , .art, .item,.axis,.badge{animation:rise .52s cubic-bezier(.18,.7,.25,1) both;animation-delay:calc(var(--i,0)*110ms)}
+.copy h1{--i:1}.copy p{--i:2}.credits{--i:3}.badge{--i:5}
+.bar{animation:grow .8s ease-out both;animation-delay:calc(var(--i)*110ms)}
+.wifi{transform-origin:335px 89px;animation:signal .65s .48s both}
+.orbit{animation:sweep 3s ease-out both}
+}
+@media print{@page{size:320mm 180mm;margin:0}body{display:block;height:auto;overflow:visible}main{width:320mm;height:180mm;break-after:page;print-color-adjust:exact}nav,aside,select,#rail{display:none}}
+.gantt{display:block;padding-top:8cqw}
+.gantt h1{font-size:3.55cqw;margin:1cqw 0 2cqw}
+.gantt p{max-width:none;font-size:1.55cqw;margin-top:1.6cqw}
+.plan{display:grid;grid-template-columns:23% 77%;align-items:center;font-size:1.32cqw}
+.lane{position:relative;height:4.65cqw;display:flex;align-items:center;border-bottom:1px solid #ffffff25;background:linear-gradient(90deg,transparent 80%,#60dbef18 80% 90%,transparent 90%)}
+.lane b{position:absolute;background:#1273de;color:white;border-radius:.45cqw;text-align:center;padding:.5cqw 0;font-size:1.23cqw;transform-origin:left}
+.lane:nth-child(10) b{background:#75e3ff;color:#092644}
+.lane:last-child b{background:#325272}
+.lane span{position:absolute;transform:translateX(-50%);white-space:nowrap;color:#76e2ff;font-weight:600}
+.lane span:first-child{transform:none}
+.lane span:last-child{transform:translateX(-100%)}
+@media screen and (prefers-reduced-motion:no-preference){.lane b{animation:grow .65s ease-out both;animation-delay:calc(var(--i)*130ms)}}
+aside{max-height:73%;overflow:auto}
+aside .speech{font-size:1.42cqw;line-height:1.42;color:white;margin:.6cqw 0 0}
+.source-line{position:absolute;left:5%;right:5%;bottom:9.2%;font-size:1cqw;line-height:1.35;opacity:.85}
+.source-line a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+dialog{max-width:760px;width:90vw;max-height:80dvh;overflow:auto;background:#f5faff;color:#10233e;border:0;border-radius:16px;padding:26px;font:16px/1.5 "Segoe UI",sans-serif}
+dialog::backdrop{background:#071831d9}
+dialog p{font-size:15px;max-width:none;margin:18px 0}
+dialog a{color:#075ee4}
+dialog .close{float:right}
+#source-list p{border-top:1px solid #bbcee1;padding-top:14px}
+@media print{dialog{display:none!important}.source-line{font-size:9pt}}
+</style>
+<main>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="#168bff" stroke-width="3.3" stroke-linecap="round"><path id="arm" d="M20 20V3M14 7l6 6 6-6"/><use href="#arm" transform="rotate(60 20 20)"/><use href="#arm" transform="rotate(120 20 20)"/><use href="#arm" transform="rotate(180 20 20)"/><use href="#arm" transform="rotate(240 20 20)"/><use href="#arm" transform="rotate(300 20 20)"/></svg>Smart Fridge</div>
+<select aria-label="Choisir la présentation"><option value="">Présentation complète</option><option>Antonin</option><option>Xavier</option><option>TK</option></select></header>
+<div id="stage" aria-live="polite"></div>
+<aside hidden></aside>
+<footer><span id="count"></span><div id="rail"></div><nav>
+<button id="timer" title="Démarrer ou suspendre (T) · Réinitialiser (Maj + T)" aria-label="Démarrer le chronomètre" style="width:auto;font-variant-numeric:tabular-nums">▷ 00:00</button>
+<button id="sources" aria-label="Afficher les sources" title="Sources (S)">S</button>
+<button id="notes" aria-label="Notes orales" title="Notes orales (N)"><svg viewBox="0 0 24 24"><path d="M4 3h16v13l-5 5H4zM15 21v-5h5M8 8h8M8 12h6"/></svg></button>
+<button id="full" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+<button id="prev" aria-label="Précédente"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button id="next" aria-label="Suivante"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</nav></footer></main>
+<dialog id="source-dialog" aria-labelledby="source-title"><form method="dialog"><button class="close" aria-label="Fermer les sources">Fermer ×</button></form><h2 id="source-title">Sources de la présentation</h2><p>Les données publiques sont datées. Les budgets, le calendrier et les décisions produit reprennent les hypothèses du dossier Smart Fridge.</p><div id="source-list"></div></dialog>
+<template id="fridge">
+<svg class="product" viewBox="0 0 600 490" aria-label="Illustration du réfrigérateur connecté et de son mode local" role="img">
+<defs>
+<linearGradient id="door"><stop stop-color="#b5c8dc"/><stop offset=".04" stop-color="#f8fcff"/><stop offset=".58" stop-color="#e1ecf5"/><stop offset=".98" stop-color="#b0c5d8"/><stop offset="1" stop-color="#f1faff"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#7693b4"/><stop offset="1" stop-color="#284262"/></linearGradient>
+<radialGradient id="shadow"><stop stop-color="#204875" stop-opacity=".4"/><stop offset="1" stop-color="#21558b" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="306" cy="248" r="205" fill="#87cfff" opacity=".29"/>
+<circle class="orbit" cx="306" cy="248" r="233" fill="none" stroke="#3289ed" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<ellipse cx="321" cy="448" rx="204" ry="27" fill="url(#shadow)"/>
+<path d="M205 50L370 32Q381 31 387 36L432 65Q438 68 438 77V409Q438 418 430 421L380 448 202 430Z" fill="url(#side)"/>
+<path d="M201 62L379 43V442L201 426Z" fill="#13243c"/>
+<g fill="url(#door)" stroke="#fff" stroke-width="1">
+<path d="M198 65Q198 52 209 51L367 34Q379 33 379 46V279L198 274Z"/>
+<path d="M198 284L379 289V434Q379 449 366 447L209 431Q198 430 198 420Z"/>
+</g>
+<path d="M211 277L366 281M384 284L436 278" stroke="#101f33" stroke-width="4"/>
+<rect x="216" y="114" width="46" height="80" fill="#0b2440" rx="8"/>
+<text x="239" y="151" fill="white" text-anchor="middle" font-size="21">4°</text>
+<path d="M227 172h24" stroke="#55dcff" stroke-width="3"/>
+<g class="badge"><rect x="396" y="111" width="166" height="58" rx="16" fill="#0763ed"/>
+<path d="M413 137q13-12 26 0m-21 6q8-8 16 0" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="426" cy="149" r="2" fill="white"/>
+<text x="451" y="146" font-size="16" fill="white">Connecté</text></g>
+<g class="badge" style="--i:7"><rect x="52" y="313" width="196" height="58" rx="16" fill="#102b51"/>
+<circle cx="78" cy="342" r="7" fill="#50edc6"/><text x="97" y="348" font-size="16" fill="white">Froid autonome</text></g>
+</svg></template>
+<script>
+const slides=[
+["Antonin","Introduction","Smart<br><em>Fridge</em>","Un projet pour simplifier le quotidien, à financer par étapes.","cover",[],"Imaginez que vous soyez devant le rayon frais et que vous hésitiez sur ce qui reste dans votre réfrigérateur. Ce soir-là, un produit acheté en double finit oublié au fond d’une étagère. C’est une situation possible que notre projet cherche à comprendre. Nous proposons un réfrigérateur connecté avec des services utiles au quotidien et un fonctionnement du froid autonome. Pendant cet oral, nous allons partir du contexte actuel, présenter nos idées, puis expliquer comment les tester et les financer. Le dossier prévoit une enveloppe totale de 2,2 à 4,5 millions d’euros. Nous recommandons de lancer le projet avec une première tranche et de décider des suivantes selon les résultats. Commençons par le problème que nous cherchons à résoudre.","Cadrage · Budget","",[3,5]],
+["Antonin","Contexte alimentaire","<em>19 kg</em> gaspillés<br>à domicile","Par habitant en France en 2024. Ce volume couvre les aliments comestibles jetés à domicile.","bars",[["À domicile","19 kg",100],["Production primaire","15 kg",78.95],["Transformation","10 kg",52.63],["Hors domicile","8 kg",42.11],["Distribution","4 kg",21.05]],"Le SDES a publié en septembre 2026 ses données pour 2024. À domicile, le gaspillage comestible atteint 19 kilogrammes par habitant. Les ménages représentent ainsi environ un tiers du gaspillage comestible français. Ce constat justifie d’étudier les usages domestiques. Il ne prouve pas qu’un appareil connecté réduira ce gaspillage. Nous devrons vérifier quelles pertes sont liées à l’oubli, aux quantités achetées ou à la conservation. Le graphique compare des kilogrammes par habitant selon les étapes de la chaîne. Les épluchures et autres parties non comestibles sont exclues de ce gaspillage. Nous éviterons également une comparaison directe avec les anciennes séries, car la méthode de mesure a évolué.","SDES · Publication 2026","Gaspillage comestible · France 2024 · kg par habitant",[0]],
+["Antonin","Contexte numérique","Une application déjà <em>à portée de main</em>","L’équipement numérique facilite l’accès au service. L’intérêt pour un frigo connecté reste à tester.","bars",[["Smartphone","91 %",91],["Objet connecté","46 %",46]],"Selon le baromètre du numérique 2026, 91 % des personnes de douze ans et plus en France possèdent un smartphone en 2025. Le même baromètre indique 46 % pour les objets connectés. Ces taux se recoupent, ils ne s’additionnent pas. Une application compagnon peut donc s’appuyer sur un équipement déjà répandu. Mais posséder un téléphone ou une montre connectée ne signifie pas vouloir acheter un réfrigérateur plus cher. Notre hypothèse est de commencer par les foyers urbains de deux à quatre personnes, en France. Cette cible sera confrontée aux usages des personnes seules. Nous voulons aussi garder des commandes locales simples pour les fonctions essentielles. TK va maintenant présenter ce que le produit pourrait apporter.","Arcep · Édition 2026","France · 12 ans et plus · équipement en 2025 · axe de 0 à 100 %",[1,3]],
+["TK","Idées produit","Trois usages à <em>mettre à l’épreuve</em>","Les fonctions de confort seront retenues selon les besoins observés et leur effort d’utilisation.","list",[["Éviter les oublis","Rappels sur les produits enregistrés et les dates saisies"],["Préparer les courses","Liste partagée et consultation des informations du foyer"],["Réagir à un incident","Alerte de température avec maintien du froid en local"]],"Nous partons de trois situations. La première est l’oubli d’un produit. Un rappel peut être utile si la saisie des informations reste assez simple. La deuxième est l’organisation des courses. Une liste partagée pourrait éviter les doublons, mais il existe déjà des applications capables de le faire. La troisième est un incident de température. Le froid doit continuer à fonctionner indépendamment du réseau, et une alerte peut informer le foyer quand la connexion est disponible. Ce sont des pistes à tester. Nous ne supposons pas une reconnaissance automatique fiable de tous les aliments. Nous regarderons le temps nécessaire pour enregistrer un achat, la fréquence des corrections et la compréhension des alertes. Ces éléments détermineront si le service reste utilisé.","Cadrage · Plan de recherche","",[3,4]],
+["TK","Vérification du besoin","Qui paiera <em>le supplément ?</em>","Les entretiens, l’observation et les tests de choix d’achat doivent relier le besoin à un prix accepté.","list",[["12 foyers","6 foyers de 2 à 4 personnes et 6 personnes seules"],["6 observations","Comprendre les gestes réels de rangement et de consommation"],["Environ 400 réponses","Tester le surcoût avec une méthode incitative"]],"Notre plan commence par douze entretiens, répartis entre la cible envisagée et les personnes seules. Nous observerons six foyers parmi eux pour comprendre les pratiques réelles. Deux tours de tests de maquettes permettront ensuite de corriger les difficultés d’utilisation. L’enquête d’environ quatre cents répondants doit mesurer le consentement à payer, avec un choix qui engage davantage qu’une simple déclaration d’intérêt. Le seuil proposé est une majorité prête à payer le supplément. Il reste provisoire. Si le résultat est proche de cinquante pour cent, l’incertitude d’échantillonnage imposera de l’interpréter avec prudence. Le recrutement devra aussi permettre de comparer les profils. Xavier va expliquer comment nous pourrons vérifier la partie technique.","Plan de recherche · Études 1 et 2","Échantillons prévisionnels · aucune enquête réalisée à ce stade",[4]],
+["Xavier","Architecture","Le froid reste <em>autonome</em>","Le réseau ajoute des services. La régulation locale assure la fonction essentielle.","time",[["Appareil","Capteurs, régulation et commandes locales"],["Connexion","Synchronisation et transmission d’alertes"],["Application","Rappels, liste partagée et consultation"]],"L’architecture proposée sépare la régulation locale des services accessibles par l’application. Si la connexion Internet tombe, le compresseur et la régulation doivent continuer à fonctionner. Une alerte distante peut être retardée, ce qui doit être visible pour l’utilisateur. Le démonstrateur prévu avant le neuvième mois vérifiera la perte du réseau et la reprise après une coupure d’alimentation. Nous étudierons aussi les composants disponibles, les mises à jour et les contraintes de conformité. Le dossier retient le fonctionnement local comme un choix de conception. Pour les données, nous privilégions ce qui est nécessaire au service. Cette architecture doit encore être validée par les essais. Les moyens matériels et les compétences doivent donc être mobilisés au bon moment.","Cadrage · Étude technique","",[3,4]],
+["Xavier","Réalisation","Du démonstrateur <em>au pilote</em>","Nous réutilisons le savoir-faire industriel existant et prévoyons des compétences complémentaires.","list",[["7 rôles","2 à 7 équivalents temps plein selon la phase"],["3 à 6 prototypes","Banc d’essai du mode local et campagne en laboratoire"],["200 appareils","Présérie pour un pilote restreint de deux mois"]],"L’entreprise du scénario maîtrise le froid et l’assemblage. Nous envisageons une fabrication hybride avec l’électronique sous-traitée et le logiciel réalisé en interne ou avec un prestataire. Sept rôles sont décrits, mais tous ne travaillent pas à plein temps pendant chaque phase. Nous prévoyons de trois à six prototypes pour les essais puis deux cents appareils de présérie pour le pilote. Ces quantités sont des hypothèses d’équipe. Le laboratoire doit être réservé trois à six mois avant les essais. Les composants et l’outillage imposent également de l’anticipation. Nous confirmerons les disponibilités auprès des fournisseurs dès le début. Le pilote permettra d’observer la stabilité et l’usage avant le lancement général.","Ressources · Gantt V2","Quantités et délais estimés par l’équipe",[8,6]],
+["Xavier","Budget total","<em>2,2 à 4,5 M€</em><br>sur trente mois","Une estimation comprenant une réserve de 10 %. Les postes devront être précisés par les devis.","bars",[["Équipe","1 033–1 651 k€",100],["Outillage industriel","300–800 k€",48.46],["Marketing","200–500 k€",30.28],["Logiciel prestataire","150–400 k€",24.23]],"Le budget couvre le projet jusqu’au lancement. Le coût du travail représente la première catégorie. Son calcul s’appuie sur des données Eurostat, puis sur des hypothèses de métier, d’effectif et de temps de travail. Les autres postes sont des estimations à confirmer. Les quatre catégories montrées sont les principales à la borne haute. Elles ne constituent pas le total, qui inclut aussi les prototypes, les essais, le pilote, les études, le cloud et les outils. Une réserve de dix pour cent s’ajoute au sous-total. Il faudra préciser les frontières entre travail interne et logiciel confié à un prestataire pour éviter de compter deux fois une même activité. L’exploitation après lancement devra être chiffrée selon les volumes retenus.","Budget · B1, B4, B6, B8","Principaux postes · barres à la borne haute · k€",[5]],
+["TK","Positionnement","Qu’apportons-nous <em>en plus ?</em>","Le benchmark doit comparer notre proposition aux solutions que les foyers utilisent déjà.","list",[["Frigo classique","Simplicité, prix et qualité du froid"],["Application seule","Liste de courses et rappels sur smartphone"],["Frigo connecté","Services intégrés, alertes et continuité locale à comparer"]],"Nous devons comparer notre idée à trois solutions. Un appareil classique répond déjà au besoin de conserver les aliments. Une application peut organiser les courses sans changer de réfrigérateur. Un appareil connecté peut intégrer des mesures et des alertes, mais il doit justifier son surcoût. Notre plan prévoit de comparer cinq à huit modèles connectés à des appareils classiques de même gamme. Nous relèverons les fonctions, le prix, les contraintes d’utilisation et les services associés. Nous ne revendiquons pas une exclusivité déjà démontrée. Le mode local et la maîtrise des données sont des pistes de différenciation. Le benchmark doit montrer à quel prix elles peuvent rester compétitives et contribuer à une marge positive.","Plan de recherche · Étude 3","Grille d’analyse proposée · pas de classement concurrentiel réalisé",[4]],
+["TK","Confiance","Collecter ce qui <em>rend service</em>","La caméra intérieure est reportée. Les habitudes alimentaires appellent une attention particulière.","list",[["Choix initial","Commencer avec des capteurs et des commandes locales"],["Transparence","Expliquer les données transmises et l’usage prévu"],["Contrôle","Examiner les possibilités de désactiver les fonctions connectées"]],"La CNIL rappelle, à propos des robots de cuisine connectés, que les fonctions peuvent collecter des habitudes alimentaires et d’utilisation. Elle invite aussi à apprécier la valeur du service par rapport au surcoût et à pouvoir désactiver des fonctions inutiles. Nous appliquons cette réflexion à notre produit. Notre cadrage reporte la caméra intérieure. Nous préciserons les données nécessaires aux alertes et les finalités de chaque collecte. L’analyse d’impact et le travail avec le délégué à la protection des données sont prévus dans le projet. Un écran de réglage compréhensible devra permettre au foyer de savoir quelles informations sont partagées. La confiance et le contrôle de l’utilisateur devront être testés pendant la conception.","CNIL · Cadrage","",[2,3]],
+["Xavier","Financement progressif","<em>195 à 425 k€</em><br>pour la première phase","Le conseil engage le projet aujourd’hui et finance les phases suivantes à chaque jalon.","bars",[["Équipe","148–310 k€",100],["Études","10–30 k€",9.68],["Cloud et outils","18–45 k€",14.52]],"Le montant initial finance neuf mois d’études et de conception. L’équipe représente entre cent quarante-huit et trois cent dix mille euros. Les études ajoutent de dix à trente mille euros. Le cloud et les outils représentent environ dix-huit à quarante-cinq mille euros pour cette phase. Avec dix pour cent de réserve et les arrondis, nous demandons cent quatre-vingt-quinze à quatre cent vingt-cinq mille euros. Le premier point de contrôle intervient dès le quatrième mois. Les montants des tranches suivantes seront précisés dans les dossiers de décision. Nous ne disposons pas encore d’une ventilation ferme pour chacune. Le conseil pourra ainsi financer le prototype, puis l’industrialisation et le lancement selon les résultats obtenus.","Budget · Tranches de financement","Postes G0 hors réserve · barres à la borne haute · k€",[5]],
+["Xavier","Rentabilité","Combien d’appareils <em>vendre ?</em>","Le point mort varie fortement avec la marge supplémentaire dégagée par chaque vente.","bars",[["Budget bas · marge 200 €","≈ 10 900",24],["Budget bas · marge 100 €","≈ 21 700",48],["Budget haut · marge 200 €","≈ 22 700",50],["Budget haut · marge 100 €","≈ 45 400",100]],"Le calcul est le budget divisé par la marge supplémentaire par appareil. Pour environ deux millions cent soixante-dix mille euros, une marge de deux cents euros conduit à près de onze mille ventes. Avec seulement cent euros, il faut vendre environ deux fois plus. Au budget haut et avec la marge basse, on atteint environ quarante-cinq mille quatre cents appareils. Cela dépasse le plafond provisoire de quarante-cinq mille retenu dans le cadrage. Il faudrait donc revoir le scénario. La marge de cent à deux cents euros reste une hypothèse. Ce point mort exclut les coûts d’exploitation après lancement, l’actualisation et les ventes prises à la gamme classique. La valeur actuelle nette et les volumes accessibles devront compléter l’analyse.","Budget · Point mort","Scénarios d’équipe · ventes nécessaires · budget bas 2,17 M€, haut 4,54 M€",[5]],
+["TK","Risques et décision","Des critères avant <em>chaque engagement</em>","Le prix est le premier risque. La décision du mois 9 doit réunir demande, marge et faisabilité.","bars",[["Prix","9 / 9",100],["Adoption","6 / 9",66.67],["Concurrence","4 / 9",44.44]],"Le registre multiplie probabilité et impact, chacun noté de un à trois. Le prix arrive en tête avec neuf sur neuf. Si le supplément n’est pas accepté ou si la marge est négative, la technologie ne suffit pas à justifier le projet. À quatre mois, nous examinerons les besoins observés. Au neuvième mois, les seuils provisoires demandent une majorité prête à payer, une marge et une valeur actuelle nette positives, ainsi qu’un mode local démontré. Il faut également un parcours de conformité crédible. Si le résultat est proche du seuil, nous compléterons les études avant de réinvestir. Si la marge est nulle ou négative, le cadrage prévoit un no-go. Antonin va montrer comment ces décisions structurent le calendrier.","Risques · Critères du cadrage","Criticité estimée par l’équipe · probabilité × impact",[7,3]],
+["Antonin","Gantt simplifié","<em>30 mois</em> jusqu’au lancement visé","La préparation commerciale commence à M24, en parallèle de la fin de l’industrialisation.","gantt",[["Études et conception",0,9],["Prototypes et conformité",9,18],["Industrialisation",18,27],["Préparation et lancement",24,30],["Pilotage",0,30]],"Le tableau reprend les grandes phases du Gantt V2. La conception dure neuf mois, puis le prototypage et la conformité neuf autres mois. L’industrialisation se situe entre les mois dix-huit et vingt-sept. La préparation du lancement commence au mois vingt-quatre. Ce chevauchement permet de viser une mise sur le marché au mois trente. Le pilote intervient après la présérie, avec la décision de lancement général autour du mois vingt-neuf. Tous ces délais restent prévisionnels. Les réservations du laboratoire, l’outillage et les fournisseurs doivent être anticipés. Le pilotage et la communication accompagnent l’ensemble du calendrier. Le tableau détaillé fourni avec la présentation permet de retrouver les périodes et les jalons.","Gantt V2 · Tableau simplifié","",[6]],
+["Antonin","Conclusion","<em>GO</em> pour<br>Smart Fridge","Engager le projet et financer sa progression selon les preuves obtenues.","end",[],"Nous recommandons de lancer Smart Fridge. Le contexte montre un problème domestique réel et une population largement équipée pour accéder à une application. Notre idée vise à mieux informer les foyers tout en conservant une régulation locale du froid. Nous avons prévu les études, les ressources et un calendrier jusqu’au lancement. Nous demandons une première tranche de cent quatre-vingt-quinze à quatre cent vingt-cinq mille euros. Le conseil disposera d’un premier bilan au quatrième mois, puis d’un dossier produit au neuvième mois. La suite du financement dépendra de la demande, de la marge, des essais et de la conformité. Les bénéfices et la rentabilité devront être démontrés au cours du projet. Merci pour votre attention, nous sommes prêts à répondre à vos questions.","Cadrage · Budget · Gantt","",[3,5,6]]
+]
+const references=[["SDES · France, données 2024 · publication du 29 septembre 2026","https://www.statistiques.developpement-durable.gouv.fr/dechets-et-gaspillage-alimentaires-en-france-en-2024-le-gaspillage-domicile-toujours-preponderant","Gaspillage comestible à domicile de 19 kg par habitant. Les séries antérieures ne sont pas directement comparables après changement de méthode."],["Arcep / CRÉDOC · Baromètre du numérique 2026 · données 2025","https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_INFOGRAPHIE.pdf","France, personnes de 12 ans et plus. Le smartphone et les objets connectés sont deux taux d’équipement qui peuvent se recouper."],["CNIL · Conseils sur les robots de cuisine connectés · 26 novembre 2019","https://www.cnil.fr/fr/robots-connectes-et-donnees-personnelles-les-conseils-de-la-cnil","Conseils sur la valeur des fonctions connectées, les données collectées et les moyens de désactiver certaines fonctions. Référence générale appliquée à notre réflexion produit."],["Projet · Cadrage","../livrables/01-cadrage.md","Cible et fonctions envisagées. Les choix produit et durées sont des hypothèses d’équipe."],["Projet · Plan de recherche","../livrables/02-plan-de-recherche.md","Échantillons prévus, benchmark et démonstrateur. Les études ne sont pas encore réalisées."],["Projet · Ressources et budget","../livrables/08-budget.md","Fourchettes de coût, tranche G0 et hypothèses de marge. Ces scénarios ne constituent pas des devis."],["Projet · Gantt V2","../livrables/05-gantt/README.md","Phases M0–M30 et lancement préparé dès M24. Le calendrier reste prévisionnel."],["Projet · Registre des risques","../livrables/09-risques.md","Criticités et réponses proposées par l’équipe."],["Projet · Ressources","../livrables/07-ressources.md","Quantités et délais à confirmer auprès des fournisseurs."]]
+// Durées de répétition en secondes, dans l’ordre du diaporama complet.
+const durations=[60,60,60,60,60,60,60,60,60,60,60,60,60,60,60]
+function clock(seconds){
+ return Math.floor(seconds/60)+' min '+String(seconds%60).padStart(2,'0')+' s'
+}
+function cue(slide){
+ const duration=durations[slides.indexOf(slide)]
+ const end=deck.slice(0,index+1).reduce((sum,item)=>sum+durations[slides.indexOf(item)],0)
+ return clock(duration)+' sur cette diapo　·　Fin visée à '+clock(end)
+}
+const $=q=>document.querySelector(q)
+const root=$('main'),stage=$('#stage'),menu=$('select'),notes=$('aside')
+let deck=slides,index=0
+function gantt(rows){
+ const marks=[[0,'G0'],[4,'PC1 · M4'],[9,'G1 · M9'],[18,'G2 · M18'],[29,'G3 · M29']]
+ const axis=marks.map(([m,label])=>'<span style="left:'+m/30*100+'%">'+label+'</span>').join('')
+ const lanes=rows.map(([label,start,end],i)=>'<div>'+label+'</div><div class="lane"><b style="--i:'+i+';left:'+start/30*100+'%;width:'+(end-start)/30*100+'%">M'+start+' – M'+end+'</b></div>').join('')
+ return '<figure class="plan"><strong>Gantt · 30 mois</strong><div class="lane">'+axis+'</div>'+lanes+'</figure>'
+}
+function content(s){
+ const [who,topic,title,lead,type,rows,speech,ref,caption]=s
+ if(type==='gantt')return '<article class="gantt"><small>'+who+'　/　'+topic+'</small><h1>'+title+'</h1>'+gantt(rows)+'<p>'+lead+'</p></article>'
+ let art=rows.map(([name,value,width],i)=>{
+ const style='style="--i:'+(i+2)+'"'
+ if(type==='time')return '<div class="axis" '+style+'><i></i><b>'+name+'</b>'+value+'</div>'
+ if(type==='bars')return '<div class="item" '+style+'><div class="row">'+name+'<strong>'+value+'</strong></div><div class="track"><div class="bar" style="width:'+width+'%"></div></div></div>'
+ return '<div class="item" '+style+'><b>'+name+'</b>'+value+'</div>'
+ }).join('')
+ if(type==='cover')art=$('#fridge').innerHTML
+ if(type==='end')art='<div class="big"><em>195 à 425 k€</em></div><div class="item">G0 · Études et conception</div><div class="item">G1 · Prototype après validation du besoin et de la marge</div><div class="item">G2 · Industrialisation puis G3 · Lancement après le pilote</div>'
+ return '<article class="'+type+'"><div class="copy"><small>'+who+'　/　'+topic+'</small><h1>'+title+'</h1><p>'+lead+'</p>'+(type==='cover'?'<div class="credits">Antonin　·　Xavier　·　TK</div>':'')+'</div><figure class="art">'+art+(caption?'<figcaption>'+caption+'</figcaption>':'')+'</figure></article>'
+}
+function dark(s){return ['Budget total','Financement progressif','Gantt simplifié','Conclusion'].includes(s[1])}
+function renderSlide(s){
+ const links=s[9].map(i=>'<a href="'+references[i][1]+'" target="_blank" rel="noopener">'+references[i][0]+'</a>').join(' · ')
+ const ganttLink=s[4]==='gantt'?' · <a href="Gantt-simplifie-oral.html" target="_blank">Ouvrir le tableau</a>':''
+ return content(s).replace('</article>','<div class="source-line">'+links+ganttLink+'</div></article>')
+}
+function go(n){
+ index=Math.max(0,Math.min(deck.length-1,n))
+ const s=deck[index]
+ root.classList.toggle('dark',dark(s))
+ stage.innerHTML=renderSlide(s)
+ notes.innerHTML='<div>'+s[0]+'　/　'+s[7]+'</div><strong>'+cue(s)+'</strong><div class="speech">'+s[6]+'</div>'
+ notes.scrollTop=0
+ $('#count').textContent=String(index+1).padStart(2,'0')+' / '+String(deck.length).padStart(2,'0')
+ $('#prev').disabled=!index
+ $('#next').disabled=index===deck.length-1
+ Array.from($('#rail').children).forEach((el,i)=>el.classList.toggle('past',i<=index))
+ history.replaceState(null,'','#'+(menu.value||'global')+'/'+(index+1))
+}
+const timer=$('#timer')
+let elapsed=0, started=null
+function updateTimer(){
+ const seconds=Math.floor((elapsed+(started===null?0:performance.now()-started))/1000)
+ timer.textContent=(started===null?'▷ ':'Ⅱ ')+String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')
+ timer.setAttribute('aria-label',started===null?'Démarrer le chronomètre':'Suspendre le chronomètre')
+}
+function resetTimer(){
+ elapsed=0
+ started=null
+ updateTimer()
+}
+timer.onclick=()=>{
+ if(started===null)started=performance.now()
+ else {elapsed+=performance.now()-started;started=null}
+ updateTimer()
+ timer.blur()
+}
+setInterval(()=>{if(started!==null)updateTimer()},250)
+function run(n=0){
+ resetTimer()
+ deck=slides.filter(s=>!menu.value||s[0]===menu.value)
+ $('#rail').replaceChildren(...deck.map((s,i)=>{
+ const b=document.createElement('button')
+ b.title=(i+1)+' · '+s[0]+' / '+s[1]
+ b.setAttribute('aria-label',b.title)
+ b.onclick=()=>go(i)
+ return b
+ }))
+ go(n)
+}
+$('#source-list').innerHTML=references.map(([label,href,detail])=>'<p><a href="'+href+'" target="_blank" rel="noopener">'+label+'</a><br>'+detail+'</p>').join('')
+$('#sources').onclick=()=>$('#source-dialog').showModal()
+menu.onchange=()=>{run();menu.blur()}
+$('#prev').onclick=()=>go(index-1)
+$('#next').onclick=stage.onclick=e=>{if(!e.target.closest('a,button'))go(index+1)}
+$('#notes').onclick=()=>{notes.hidden=!notes.hidden;$('#notes').setAttribute('aria-pressed',String(!notes.hidden))}
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('#full').title='Utiliser F11'}}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target===menu||$('#source-dialog').open)return
+ if(e.key===' '&&e.target.closest('button'))return
+ if(e.key.toLowerCase()==='t'){if(!e.repeat)e.shiftKey?resetTimer():timer.click();return}
+ const action={ArrowRight:()=>go(index+1),PageDown:()=>go(index+1),' ':()=>go(index+1),ArrowLeft:()=>go(index-1),PageUp:()=>go(index-1),Home:()=>go(0),End:()=>go(deck.length-1),f:()=>$('#full').click(),n:()=>$('#notes').click(),s:()=>$('#sources').click(),Escape:()=>notes.hidden=true}[e.key]
+ if(action){e.preventDefault();action()}
+})
+const [name,num]=location.hash.slice(1).split('/')
+if(slides.some(s=>s[0]===name))menu.value=name
+run((parseInt(num,10)||1)-1)
+window.onbeforeprint=()=>{
+ root.hidden=true
+ deck.forEach(s=>{
+ const page=document.createElement('main')
+ page.className=dark(s)?'print dark':'print'
+ page.innerHTML=renderSlide(s)
+ document.body.append(page)
+ })
+}
+window.onafterprint=()=>{document.querySelectorAll('.print').forEach(p=>p.remove());root.hidden=false}
+</script>
+</html>

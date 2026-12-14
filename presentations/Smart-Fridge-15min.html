@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Fridge · Soutenance de 15 minutes</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081729;color:#10233e;font-family:"Segoe UI",Arial,sans-serif;display:grid;place-items:center;height:100dvh;overflow:hidden}
+main{width:min(100vw,177.7778dvh);aspect-ratio:16/9;container-type:inline-size;position:relative;background:#edf6fb;overflow:hidden}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header,footer{position:absolute;left:5%;right:5%;z-index:3;font-size:1.12cqw}
+header{top:5%}footer{bottom:3.4%;gap:1.7cqw}
+.brand{font-size:1.5cqw;font-weight:700;letter-spacing:-.05em;display:flex;gap:.7cqw;align-items:center}
+.brand svg{width:2.55cqw}
+button,select{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:.5cqw;border-radius:.6cqw}
+button:hover,select:hover{background:#0085ff19}button:disabled{opacity:.3;cursor:default}
+button:focus-visible,select:focus-visible{outline:2px solid #009afa}
+select{font-weight:600}option{color:#10233e;background:white}
+nav{display:flex;align-items:center;gap:.6cqw}
+nav button{width:3cqw;height:3cqw;display:grid;place-items:center}
+nav svg{width:1.6cqw;height:1.6cqw;fill:none;stroke:currentColor;stroke-width:1.75}
+#next{background:#0861ed;color:white;border-radius:50%}
+#count{font-variant-numeric:tabular-nums;font-weight:600}
+#rail{flex:1;display:flex;gap:.32cqw}
+#rail button{flex:1;padding:1cqw 0}
+#rail button:before{content:"";display:block;height:.23cqw;background:currentColor;opacity:.17}
+#rail .past:before{background:#208aff;opacity:1}
+article{position:absolute;inset:0;background:radial-gradient(ellipse at 82% 55%,#c2e6ff,transparent 55%),linear-gradient(115deg,#fcfdff,#e1f1ff);display:grid;align-items:center;grid-template-columns:49% 46%;gap:5%;padding:6% 5%}
+.dark{color:white;background:#091c38}
+.dark article{background:radial-gradient(ellipse at 85% 50%,#143f73,transparent 57%),#091c38}
+.copy{position:relative;z-index:1}
+small{font-size:1.05cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#065cce}
+.dark small,.dark em,.dark b{color:#76e2ff}
+h1{font-size:4.7cqw;line-height:1.02;letter-spacing:-.059em;margin:1.6cqw 0 2cqw;text-wrap:balance}
+em,b{font-style:normal;color:#075ee4}
+p{font-size:1.75cqw;line-height:1.38;margin:0;max-width:39cqw;text-wrap:pretty}
+.cover h1{font-size:9.2cqw;line-height:.9;letter-spacing:-.078em}
+.credits{margin-top:2.5cqw;font-size:1.2cqw;font-weight:600}
+.art{position:relative}
+.product{width:51cqw;margin-left:-6cqw;display:block}
+figure{margin:0}
+figcaption{font-size:1.12cqw;opacity:.85;margin-top:1.6cqw}
+.big{font-size:5.25cqw;letter-spacing:-.06em;line-height:1.12;font-weight:700}
+.item{border-top:1px solid #6584a764;padding:1.35cqw 0;font-size:1.48cqw;line-height:1.35}
+.item b{display:block;font-size:2cqw;letter-spacing:-.035em;margin-bottom:.3cqw}
+.item strong{font-size:1.85cqw}
+.track{height:.85cqw;background:#7392ad38;border-radius:1cqw;margin:.8cqw 0}
+.bar{background:linear-gradient(90deg,#0066f5,#23c8f1);border-radius:1cqw;height:100%;transform-origin:left}
+.axis{display:flex;gap:1.6cqw;align-items:center;font-size:1.5cqw;position:relative;height:5.6cqw}
+.axis:before{content:"";position:absolute;left:.51cqw;top:-50%;height:100%;width:.15cqw;background:#51bafa}
+.axis:first-child:before{display:none}
+.axis i{width:1.2cqw;height:1.2cqw;background:#45caff;border-radius:50%;box-shadow:0 0 0 .45cqw #45caff27;z-index:1}
+.axis b{width:10cqw}
+aside{position:absolute;inset:auto 5% 12%;z-index:4;padding:2cqw 3cqw;background:#081932;color:white;border-radius:1cqw;box-shadow:0 1cqw 5cqw #0004;font-size:1.55cqw;line-height:1.45;border:1px solid #7192b1}
+aside div{color:#85dfff;font-size:1.1cqw;margin-bottom:.8cqw}
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;transform:translateY(1.7cqw)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes signal{from{opacity:.1;transform:scale(.6)}}
+@keyframes sweep{from{stroke-dashoffset:95}}
+@media screen and (prefers-reduced-motion:no-preference){
+.copy>* , .art, .item,.axis,.badge{animation:rise .52s cubic-bezier(.18,.7,.25,1) both;animation-delay:calc(var(--i,0)*110ms)}
+.copy h1{--i:1}.copy p{--i:2}.credits{--i:3}.badge{--i:5}
+.bar{animation:grow .8s ease-out both;animation-delay:calc(var(--i)*110ms)}
+.wifi{transform-origin:335px 89px;animation:signal .65s .48s both}
+.orbit{animation:sweep 3s ease-out both}
+}
+@media print{@page{size:320mm 180mm;margin:0}body{display:block;height:auto;overflow:visible}main{width:320mm;height:180mm;break-after:page;print-color-adjust:exact}nav,aside,select,#rail{display:none}}
+.gantt{display:block;padding-top:8cqw}
+.gantt h1{font-size:3.55cqw;margin:1cqw 0 2cqw}
+.gantt p{max-width:none;font-size:1.55cqw;margin-top:1.6cqw}
+.plan{display:grid;grid-template-columns:23% 77%;align-items:center;font-size:1.32cqw}
+.lane{position:relative;height:4.65cqw;display:flex;align-items:center;border-bottom:1px solid #ffffff25;background:linear-gradient(90deg,transparent 80%,#60dbef18 80% 90%,transparent 90%)}
+.lane b{position:absolute;background:#1273de;color:white;border-radius:.45cqw;text-align:center;padding:.5cqw 0;font-size:1.23cqw;transform-origin:left}
+.lane:nth-child(10) b{background:#75e3ff;color:#092644}
+.lane:last-child b{background:#325272}
+.lane span{position:absolute;transform:translateX(-50%);white-space:nowrap;color:#76e2ff;font-weight:600}
+.lane span:first-child{transform:none}
+.lane span:last-child{transform:translateX(-100%)}
+@media screen and (prefers-reduced-motion:no-preference){.lane b{animation:grow .65s ease-out both;animation-delay:calc(var(--i)*130ms)}}
+aside{max-height:73%;overflow:auto}
+aside .speech{font-size:1.42cqw;line-height:1.42;color:white;margin:.6cqw 0 0}
+</style>
+<main>
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="#168bff" stroke-width="3.3" stroke-linecap="round"><path id="arm" d="M20 20V3M14 7l6 6 6-6"/><use href="#arm" transform="rotate(60 20 20)"/><use href="#arm" transform="rotate(120 20 20)"/><use href="#arm" transform="rotate(180 20 20)"/><use href="#arm" transform="rotate(240 20 20)"/><use href="#arm" transform="rotate(300 20 20)"/></svg>Smart Fridge</div>
+<select aria-label="Choisir le parcours"><option value="">Oral complet · 15 min</option><option>Antonin</option><option>Xavier</option><option>TK</option></select></header>
+<div id="stage" aria-live="polite"></div>
+<aside hidden></aside>
+<footer><span id="count"></span><div id="rail"></div><nav>
+<button id="timer" title="Démarrer ou suspendre (T) · Réinitialiser (Maj + T)" aria-label="Démarrer le chronomètre" style="width:auto;font-variant-numeric:tabular-nums">▷ 00:00</button>
+<button id="notes" aria-label="Notes orales" title="Notes orales (N)"><svg viewBox="0 0 24 24"><path d="M4 3h16v13l-5 5H4zM15 21v-5h5M8 8h8M8 12h6"/></svg></button>
+<button id="full" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+<button id="prev" aria-label="Précédente"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button id="next" aria-label="Suivante"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</nav></footer></main>
+<template id="fridge">
+<svg class="product" viewBox="0 0 600 490" aria-label="Illustration du réfrigérateur connecté et de son mode local" role="img">
+<defs>
+<linearGradient id="door"><stop stop-color="#b5c8dc"/><stop offset=".04" stop-color="#f8fcff"/><stop offset=".58" stop-color="#e1ecf5"/><stop offset=".98" stop-color="#b0c5d8"/><stop offset="1" stop-color="#f1faff"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#7693b4"/><stop offset="1" stop-color="#284262"/></linearGradient>
+<radialGradient id="shadow"><stop stop-color="#204875" stop-opacity=".4"/><stop offset="1" stop-color="#21558b" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="306" cy="248" r="205" fill="#87cfff" opacity=".29"/>
+<circle class="orbit" cx="306" cy="248" r="233" fill="none" stroke="#3289ed" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<ellipse cx="321" cy="448" rx="204" ry="27" fill="url(#shadow)"/>
+<path d="M205 50L370 32Q381 31 387 36L432 65Q438 68 438 77V409Q438 418 430 421L380 448 202 430Z" fill="url(#side)"/>
+<path d="M201 62L379 43V442L201 426Z" fill="#13243c"/>
+<g fill="url(#door)" stroke="#fff" stroke-width="1">
+<path d="M198 65Q198 52 209 51L367 34Q379 33 379 46V279L198 274Z"/>
+<path d="M198 284L379 289V434Q379 449 366 447L209 431Q198 430 198 420Z"/>
+</g>
+<path d="M211 277L366 281M384 284L436 278" stroke="#101f33" stroke-width="4"/>
+<rect x="216" y="114" width="46" height="80" fill="#0b2440" rx="8"/>
+<text x="239" y="151" fill="white" text-anchor="middle" font-size="21">4°</text>
+<path d="M227 172h24" stroke="#55dcff" stroke-width="3"/>
+<g class="badge"><rect x="396" y="111" width="166" height="58" rx="16" fill="#0763ed"/>
+<path d="M413 137q13-12 26 0m-21 6q8-8 16 0" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="426" cy="149" r="2" fill="white"/>
+<text x="451" y="146" font-size="16" fill="white">Connecté</text></g>
+<g class="badge" style="--i:7"><rect x="52" y="313" width="196" height="58" rx="16" fill="#102b51"/>
+<circle cx="78" cy="342" r="7" fill="#50edc6"/><text x="97" y="348" font-size="16" fill="white">Froid autonome</text></g>
+</svg></template>
+<script>
+const slides=[
+["Antonin","Ouverture","Smart<br><em>Fridge</em>","Lançons le réfrigérateur connecté et finançons chaque phase selon les résultats obtenus.","cover",[],"Imaginez que vous soyez au supermarché, incapable de vous rappeler ce qui reste dans le réfrigérateur. Vous rachetez le même produit, et l’un des deux finit à la poubelle. C’est une situation que nous voulons examiner. Notre question pour le conseil est simple. Quel investissement pouvons-nous engager aujourd’hui pour savoir si ce service vaut le surcoût ? Nous recommandons de lancer le projet et de débloquer les fonds par étapes.","Cadrage · Note au conseil"],
+["Antonin","Opportunité","Pourquoi investir <em>maintenant ?</em>","Les marges de notre gamme classique diminuent. Nous voulons tester ce que les foyers seraient prêts à payer en plus.","list",[["En France","Cibler d’abord les foyers urbains de 2 à 4 personnes"],["Au quotidien","Tester les rappels pour éviter les oublis et les alertes de température"],["En usine","Adapter notre gamme et notre ligne d’assemblage existantes"]],"Notre point de départ est une baisse des marges sur les appareils classiques. Nous ciblons d’abord en France les foyers urbains de deux à quatre personnes, équipés d’un smartphone. Prenons deux usages possibles. Un rappel permettrait de consommer un produit oublié. Une alerte de température aiderait à réagir quand la porte est mal fermée. Ces deux services répondent à des besoins différents. Nous vérifierons lequel peut justifier une montée en gamme. Nous pouvons partir de notre maîtrise du froid et confier l’électronique à un partenaire. L’enjeu est de vérifier si les services apportent assez de valeur pour dégager une marge supplémentaire. La première exigence concerne le maintien du froid.","Cadrage · Marché et fabrication"],
+["Antonin","Faisabilité","Le Wi-Fi coupe.<br><em>Le froid continue.</em>","Nous retenons le fonctionnement local comme exigence de conception.","time",[["M1 à M4","Examiner les composants"],["M7 à M9","Tester la perte du réseau"],["Avant M18","Vérifier la conformité"]],"Si la box Internet tombe en panne pendant un week-end, les aliments doivent rester au froid. La régulation de température doit donc fonctionner sur l’appareil, indépendamment du service en ligne. Nous examinerons les capteurs et les modules disponibles, puis nous simulerons une coupure réseau sur un démonstrateur. Une coupure électrique appelle un essai différent. Dans ce cas, nous vérifierons la reprise du froid quand le courant revient. Le référentiel ETSI recommande le fonctionnement local. Nous en faisons un critère du projet. Les essais en laboratoire et l’analyse d’impact sur les données suivront avant G2. Xavier va chiffrer les moyens nécessaires.","Plan de recherche · Étude 4"],
+["Xavier","Ressources","Anticiper les <em>délais d’essai</em>","Le laboratoire se réserve trois à six mois à l’avance. Nous vérifierons sa disponibilité dès le démarrage.","list",[["7 rôles","2 à 7 équivalents temps plein selon la phase"],["3 à 6 prototypes","Essais sur la gamme existante"],["200 appareils","Présérie pour un pilote de deux mois"]],"Une date d’essai peut déterminer le calendrier de toute la phase. Si le laboratoire a six mois d’attente, commander les prototypes au bon moment ne suffit pas. Nous devrons réserver le créneau en amont et vérifier la disponibilité des composants. Les sept métiers du projet interviennent à des moments différents. Nous prévoyons deux à quatre équivalents temps plein au départ, puis cinq à sept pour les prototypes et l’industrialisation. Les premiers appareils serviront aux essais techniques. Les deux cents unités de présérie serviront ensuite à observer l’usage en conditions réelles. Les quantités et délais sont nos hypothèses de travail. Les capteurs peuvent aussi demander trois à six mois. Nous confirmerons ces délais auprès des fournisseurs dès le démarrage.","Ressources · PMP"],
+["Xavier","Financement","<em>195 à 425 k€</em><br>pour démarrer","Sur les 2,2 à 4,5 M€ estimés, cette première tranche couvre neuf mois de conception, réserve de 10 % incluse.","bars",[["Équipe","148 à 310 k€",100],["Études","10 à 30 k€",9.68],["Cloud et licences","18 à 45 k€",14.52]],"Sur le graphique, la première barre explique l’essentiel du montant demandé. Pendant neuf mois, nous mobilisons entre deux et quatre équivalents temps plein. Pour estimer leur coût, nous sommes partis des données Eurostat sur le coût du travail en France. Après ajustement selon les métiers, nous arrivons à environ 8 200 à 8 600 euros par mois pour une personne à temps plein, charges comprises. À cela s’ajoutent le recrutement des participants, les études, le cloud et les licences. Nous réservons dix pour cent pour les imprévus. Si les entretiens ne confirment aucun besoin, nous pouvons arrêter au premier bilan et éviter d’engager les dépenses d’outillage. Les barres comparent les bornes hautes avant réserve. L’addition donne 176 à 385 k€, puis environ 195 à 425 k€ après réserve et arrondi. Le projet complet est estimé entre 2,2 et 4,5 M€ sur trente mois.","Budget · Financement G0","Montants hors réserve · Barres à la borne haute"],
+["Xavier","Rentabilité","Combien d’appareils <em>vendre ?</em>","Avec 100 € de marge supplémentaire et le budget haut, le point mort dépasse notre seuil provisoire de 45 000 ventes.","bars",[["2,17 M€ ÷ 200 €","≈ 10 900",24],["2,17 M€ ÷ 100 €","≈ 21 700",48],["4,54 M€ ÷ 200 €","≈ 22 700",50],["4,54 M€ ÷ 100 €","≈ 45 400",100]],"Comment lire ces quatre scénarios ? Prenons le budget bas de 2,17 millions d’euros. Pour chaque appareil vendu, on regarde la marge gagnée en plus de celle du modèle classique. Avec deux cents euros supplémentaires par vente, il faut environ onze mille ventes pour récupérer la mise. Si cette marge tombe à cent euros, il faut vendre deux fois plus d’appareils. Regardez maintenant la dernière barre. Au budget haut, avec seulement cent euros de marge, on arrive à environ 45 400 ventes. Cela dépasse notre plafond provisoire de 45 000. Dans ce cas, nous devrons revoir le coût ou la proposition commerciale. Même dans un scénario favorable, il reste à établir que le marché peut absorber ces volumes. Ces scénarios excluent l’exploitation après lancement et les ventes prises à la gamme classique. Nous devrons vérifier les volumes accessibles et calculer la valeur actuelle nette avant G1. TK va expliquer comment nous testerons le prix.","Budget · Point mort","Appareils à vendre selon quatre hypothèses"],
+["TK","Risques de marché","Le prix arrive <em>en tête</em>","Nous testerons le surcoût avec un choix d’achat qui engage les participants.","bars",[["Prix","9 / 9",100],["Adoption","6 / 9",66.67],["Concurrence","4 / 9",44.44]],"Nous avons classé trois risques en multipliant une probabilité et un impact, chacun noté de un à trois. Le prix obtient neuf sur neuf. Si le prix accepté couvre à peine le coût supplémentaire, chaque vente contribue trop peu au remboursement du projet. L’adoption arrive ensuite. Un acheteur peut trouver une fonction intéressante et cesser de l’utiliser au bout de quelques jours. Enfin, si un concurrent offre le même service moins cher, notre avantage disparaît. Voici comment nous allons tester ces trois risques.","Risques · R1 à R3","Criticité estimée par l’équipe sur 9"],
+["TK","Validation commerciale","Qui paiera <em>le surcoût ?</em>","Avant de financer le prototype, nous vérifierons si le prix accepté par les foyers laisse une marge suffisante.","list",[["12 foyers","Comparer les usages de six foyers de 2 à 4 personnes et de six personnes seules"],["5 à 8 modèles connectés","Relever les prix des équivalents classiques de même gamme"],["Environ 400 répondants","Mesurer la part prête à payer le supplément"]],"Nous commencerons par douze entretiens. Pourquoi inclure des personnes seules ? Parce que notre cible de départ pourrait être trop étroite. Chez six des douze foyers, nous observerons aussi comment les courses sont rangées et les oublis gérés. En parallèle, nous comparerons cinq à huit appareils connectés avec leurs équivalents classiques. Cela permet d’isoler le supplément lié aux fonctions connectées. Ensuite, nous prévoyons environ quatre cents réponses à un test où le choix d’achat engage les participants. Notre seuil provisoire est une majorité prête à payer le supplément. Imaginons que le résultat soit de 52 %. Avec une incertitude estimée à cinq points dans les hypothèses du plan, le résultat resterait proche du seuil. Je proposerais alors de vérifier ce résultat avant d’investir davantage. Antonin va situer ces décisions dans le calendrier.","Plan de recherche · Études 1 à 3","Échantillons prévus · Seuil provisoire supérieur à 50 %"],
+["Antonin","Planning prévisionnel","<em>30 mois</em> jusqu’au lancement","Dès le mois 24, la préparation commerciale avance en parallèle de l’industrialisation.","gantt",[["Études et conception",0,9],["Prototypes et conformité",9,18],["Industrialisation",18,27],["Préparation et lancement",24,30],["Pilotage",0,30]],"Sur le Gantt, suivez d’abord les trois premières barres. Nous avons prévu neuf mois de conception, neuf mois de prototypage et neuf mois d’industrialisation. La zone en surbrillance explique comment nous tenons l’objectif de trente mois. Dès le mois 24, pendant que l’usine termine la préparation de la série, l’équipe commerciale prépare le lancement. Le pilote reste conditionné à la validation de la présérie. Les dates indiquent nos objectifs de travail. À G0, nous mobilisons l’équipe. Au mois 4, nous vérifions le besoin. À G1, le conseil décide du financement du prototype. À G2, la conformité conditionne le passage en production. Après deux mois de pilote, G3 ouvre la voie au lancement général.","Gantt V2 · Vue d’ensemble"],
+["Antonin","Planning","Une rupture de <em>composant</em>","Pour limiter le risque de retard, nous prévoyons deux fournisseurs qualifiés et un stock partiel avant le lancement.","list",[["3 mois","Indisponibilité simulée d’un composant"],["120 à 180 k€","Coût estimé de l’immobilisation de l’équipe"],["10 % de réserve","De quoi couvrir ce scénario pris isolément"]],"Voici ce qui se passerait si un composant indispensable devenait indisponible pendant trois mois. Si cinq à sept personnes restent mobilisées pendant ce délai, leur coût continue à courir. Nous prévoyons donc de qualifier deux fournisseurs en amont et de constituer un stock partiel avant le lancement. La réserve absorbe le coût estimé de ce scénario, mais plusieurs incidents simultanés imposeraient un nouvel arbitrage. Xavier va expliquer le choix que nous avons fait pour la caméra.","Gantt V2 · Risque R5"],
+["Xavier","Vie privée","Une caméra peut <em>trop révéler</em>","Des images du réfrigérateur pourraient révéler des informations sur la santé ou les convictions du foyer.","list",[["Décision","Reporter la caméra intérieure"],["Conception","Limiter la collecte aux données utiles"],["Vérification","Évaluer les risques avec le délégué à la protection des données"]],"Imaginons qu’on propose une caméra pour reconnaître automatiquement les aliments. Cela pourrait simplifier la saisie des stocks, mais que révéleraient les images ? Certains achats pourraient permettre de déduire des informations sur la santé ou les convictions d’un membre du foyer. Nous avons choisi de reporter cette fonction. Pour une alerte de température, par exemple, nous pouvons commencer par une mesure du capteur. Nous devons préciser quelles données quittent l’appareil, qui y accède et combien de temps elles restent disponibles. Nous examinerons ces choix avec le délégué à la protection des données avant le pilote. Nous avons prévu une analyse d’impact. TK va expliquer ce qui reste à prouver du côté des utilisateurs.","Cadrage · Fonctions clés"],
+["TK","Attentes des foyers","Que vaut la <em>fiabilité</em> pour un foyer ?","Les incidents observés en milieu professionnel ne suffisent pas à prédire ce qui motivera un achat à domicile.","list",[["Confort","Éviter les oublis et simplifier les courses"],["Fiabilité","Être alerté en cas de problème de température"],["Étude 1","Comparer ces attentes à partir de situations vécues"]],"Les incidents qui avaient retenu notre attention concernaient des installations professionnelles. Pour connaître les priorités d’un particulier, je commencerais par lui demander de raconter la dernière fois qu’il a dû jeter des aliments. Est-ce qu’il avait oublié un produit, acheté trop de provisions ou subi une panne ? Selon sa réponse, une liste de courses ou une alerte de température pourrait avoir davantage de valeur. Ce choix détermine quelles fonctions méritent un investissement.","Revue de groupe · Hypothèse H2"],
+["TK","Coûts à confirmer","Des coûts difficiles <em>à vérifier</em>","Un tarif public de connexion ne couvre qu’une petite partie de la facture cloud.","list",[["Données publiques","Eurostat pour le coût du travail"],["Hypothèses chiffrées","Prototypes, essais et outillage"],["Dès le démarrage","Demander des devis comparables"]],"Pour les prototypes, nous avons retenu de trois à six appareils à un coût hypothétique de vingt à quarante mille euros chacun. Cela donne soixante à deux cent quarante mille euros. Cette amplitude montre pourquoi il faut préciser les quantités et demander des devis comparables. Même vigilance pour le cloud. Un tarif de connexion par appareil ne couvre ni l’infrastructure ni le support. Les premières consultations devront donc préciser le contenu de chaque offre pour mettre à jour le budget.","Budget · B1, B3 et B10"],
+["TK","Conditions de poursuite","Quatre critères pour <em>financer le prototype</em>","Au mois 9, le conseil évaluera ces seuils provisoires à partir des études et du démonstrateur.","list",[["Demande","Plus de 50 % des foyers acceptent le surcoût"],["Rentabilité","Marge unitaire et valeur actuelle nette positives"],["Technique","Froid hors réseau et redémarrage après coupure"],["Conformité","Parcours crédible vers le marquage CE et la protection des données"]],"Au quatrième mois, si les foyers ne rencontrent pas le problème visé, nous pouvons réorienter ou arrêter le projet. Si le besoin se confirme, nous préparons la décision du neuvième mois. Il faudra réunir quatre éléments. Une majorité devra accepter le supplément proposé. Le projet devra créer de la valeur, avec une marge positive par appareil. Le démonstrateur devra maintenir le froid sans réseau et redémarrer après une coupure de courant. Enfin, l’équipe devra montrer comment elle respectera les exigences de conformité. Une marge nulle ou négative suffit à écarter le lancement en l’état. Antonin va conclure sur l’engagement que nous demandons aujourd’hui.","Note au conseil · Critères G1"],
+["Antonin","Décision","<em>GO</em> pour<br>Smart Fridge","Lançons le projet dès maintenant. À chaque jalon, le conseil décidera du financement de la phase suivante.","end",[],"Notre recommandation est de lancer Smart Fridge. Nous demandons au conseil de mobiliser l’équipe et d’autoriser une première tranche de 195 à 425 mille euros. Elle nous permettra de confronter le produit aux besoins des foyers et de vérifier ce que nous pouvons fabriquer avec une marge suffisante. Nous reviendrons au quatrième mois avec un premier bilan. Le conseil disposera ensuite de résultats pour décider du prototype, de l’industrialisation puis du lancement commercial. Merci pour votre attention.","Budget · Financement par jalon"]
+]
+// Durées de répétition en secondes, dans l’ordre du diaporama complet.
+const durations=[35,55,55,65,80,85,55,80,65,45,70,50,50,65,45]
+function clock(seconds){
+ return Math.floor(seconds/60)+' min '+String(seconds%60).padStart(2,'0')+' s'
+}
+function cue(slide){
+ const duration=durations[slides.indexOf(slide)]
+ const end=deck.slice(0,index+1).reduce((sum,item)=>sum+durations[slides.indexOf(item)],0)
+ return clock(duration)+' sur cette diapo　·　Fin visée à '+clock(end)
+}
+const $=q=>document.querySelector(q)
+const root=$('main'),stage=$('#stage'),menu=$('select'),notes=$('aside')
+let deck=slides,index=0
+function gantt(rows){
+ const marks=[[0,'G0'],[4,'PC1 · M4'],[9,'G1 · M9'],[18,'G2 · M18'],[29,'G3 · M29']]
+ const axis=marks.map(([m,label])=>'<span style="left:'+m/30*100+'%">'+label+'</span>').join('')
+ const lanes=rows.map(([label,start,end],i)=>'<div>'+label+'</div><div class="lane"><b style="--i:'+i+';left:'+start/30*100+'%;width:'+(end-start)/30*100+'%">M'+start+' – M'+end+'</b></div>').join('')
+ return '<figure class="plan"><strong>Gantt · 30 mois</strong><div class="lane">'+axis+'</div>'+lanes+'</figure>'
+}
+function content(s){
+ const [who,topic,title,lead,type,rows,speech,ref,caption]=s
+ if(type==='gantt')return '<article class="gantt"><small>'+who+'　/　'+topic+'</small><h1>'+title+'</h1>'+gantt(rows)+'<p>'+lead+'</p></article>'
+ let art=rows.map(([name,value,width],i)=>{
+ const style='style="--i:'+(i+2)+'"'
+ if(type==='time')return '<div class="axis" '+style+'><i></i><b>'+name+'</b>'+value+'</div>'
+ if(type==='bars')return '<div class="item" '+style+'><div class="row">'+name+'<strong>'+value+'</strong></div><div class="track"><div class="bar" style="width:'+width+'%"></div></div></div>'
+ return '<div class="item" '+style+'><b>'+name+'</b>'+value+'</div>'
+ }).join('')
+ if(type==='cover')art=$('#fridge').innerHTML
+ if(type==='end')art='<div class="big"><em>195 à 425 k€</em></div><div class="item">G0 · Études et conception</div><div class="item">G1 · Prototype après validation du besoin et de la marge</div><div class="item">G2 · Industrialisation puis G3 · Lancement après le pilote</div>'
+ return '<article class="'+type+'"><div class="copy"><small>'+who+'　/　'+topic+'</small><h1>'+title+'</h1><p>'+lead+'</p>'+(type==='cover'?'<div class="credits">Antonin　·　Xavier　·　TK</div>':'')+'</div><figure class="art">'+art+(caption?'<figcaption>'+caption+'</figcaption>':'')+'</figure></article>'
+}
+function dark(s){return ['Financement','Planning prévisionnel','Vie privée','Décision'].includes(s[1])}
+function go(n){
+ index=Math.max(0,Math.min(deck.length-1,n))
+ const s=deck[index]
+ root.classList.toggle('dark',dark(s))
+ stage.innerHTML=content(s)
+ notes.innerHTML='<div>'+s[0]+'　/　'+s[7]+'</div><strong>'+cue(s)+'</strong><div class="speech">'+s[6]+'</div>'
+ notes.scrollTop=0
+ $('#count').textContent=String(index+1).padStart(2,'0')+' / '+String(deck.length).padStart(2,'0')
+ $('#prev').disabled=!index
+ $('#next').disabled=index===deck.length-1
+ Array.from($('#rail').children).forEach((el,i)=>el.classList.toggle('past',i<=index))
+ history.replaceState(null,'','#'+(menu.value||'global')+'/'+(index+1))
+}
+const timer=$('#timer')
+let elapsed=0, started=null
+function updateTimer(){
+ const seconds=Math.floor((elapsed+(started===null?0:performance.now()-started))/1000)
+ timer.textContent=(started===null?'▷ ':'Ⅱ ')+String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')
+ timer.setAttribute('aria-label',started===null?'Démarrer le chronomètre':'Suspendre le chronomètre')
+}
+function resetTimer(){
+ elapsed=0
+ started=null
+ updateTimer()
+}
+timer.onclick=()=>{
+ if(started===null)started=performance.now()
+ else {elapsed+=performance.now()-started;started=null}
+ updateTimer()
+ timer.blur()
+}
+setInterval(()=>{if(started!==null)updateTimer()},250)
+function run(n=0){
+ resetTimer()
+ deck=slides.filter(s=>!menu.value||s[0]===menu.value)
+ $('#rail').replaceChildren(...deck.map((s,i)=>{
+ const b=document.createElement('button')
+ b.title=(i+1)+' · '+s[0]+' / '+s[1]
+ b.setAttribute('aria-label',b.title)
+ b.onclick=()=>go(i)
+ return b
+ }))
+ go(n)
+}
+menu.onchange=()=>{run();menu.blur()}
+$('#prev').onclick=()=>go(index-1)
+$('#next').onclick=stage.onclick=()=>go(index+1)
+$('#notes').onclick=()=>{notes.hidden=!notes.hidden;$('#notes').setAttribute('aria-pressed',String(!notes.hidden))}
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('#full').title='Utiliser F11'}}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target===menu)return
+ if(e.key===' '&&e.target.closest('button'))return
+ if(e.key.toLowerCase()==='t'){if(!e.repeat)e.shiftKey?resetTimer():timer.click();return}
+ const action={ArrowRight:()=>go(index+1),PageDown:()=>go(index+1),' ':()=>go(index+1),ArrowLeft:()=>go(index-1),PageUp:()=>go(index-1),Home:()=>go(0),End:()=>go(deck.length-1),f:()=>$('#full').click(),n:()=>$('#notes').click(),Escape:()=>notes.hidden=true}[e.key]
+ if(action){e.preventDefault();action()}
+})
+const [name,num]=location.hash.slice(1).split('/')
+if(slides.some(s=>s[0]===name))menu.value=name
+run((parseInt(num,10)||1)-1)
+window.onbeforeprint=()=>{
+ root.hidden=true
+ deck.forEach(s=>{
+ const page=document.createElement('main')
+ page.className=dark(s)?'print dark':'print'
+ page.innerHTML=content(s)
+ document.body.append(page)
+ })
+}
+window.onafterprint=()=>{document.querySelectorAll('.print').forEach(p=>p.remove());root.hidden=false}
+</script>
+</html>
