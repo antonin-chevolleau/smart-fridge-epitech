@@ -39,6 +39,18 @@ Le total cible est de quinze minutes, avec cinq minutes pour chacun. Les temps s
 - La slide 15 montre qu’une marge divisée par deux double le nombre de ventes nécessaire, à budget fixe.
 - La conclusion demande de lancer le projet et de valider la tranche initiale de 195 à 425 k€.
 
+## Lecture des nouveaux schémas
+
+- Slide 3, la grille de cent points illustre les 91 % de personnes équipées d’un smartphone.
+- Slide 8, la chaîne relie les prototypes aux essais puis aux appareils pilotes.
+- Slide 9, les deux budgets empilés utilisent la même échelle et incluent tous les postes et la réserve.
+- Slide 10, le parcours relie les entretiens et les tests à la décision commerciale.
+- Slide 11, les étapes de collecte, de traitement et de partage montrent les questions de protection des données.
+- Slide 12, l’arbre relie les résultats aux décisions de poursuivre, compléter ou arrêter en l’état.
+- Slide 13, l’escalier illustre les financements par jalon. Sa hauteur ne représente pas un montant.
+- Slide 15, le schéma montre comment une marge divisée par deux double le nombre de ventes nécessaire, à budget fixe.
+- Slide 17, la conclusion réunit la tranche demandée et les trois actions de lancement, de mesure et de décision.
+
 ## Acteurs du marché
 
 La slide 5 présente Samsung, LG, Haier, Bosch et Liebherr à partir de pages officielles françaises. Elle compare les services annoncés par les fabricants. La disponibilité dépend des modèles et les fonctions ne sont pas communes à toute une gamme.
