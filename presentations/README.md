@@ -2,9 +2,10 @@
 
 ## Version actuelle
 
-- [Diaporama animé](Smart-Fridge-Contexte-GO-15min.html), avec les parcours Antonin, Xavier et TK, les notes et les sources.
-- [Présentation en PDF](Smart-Fridge-Contexte-GO-15min.pdf).
-- [Guide de passage et minutage](Guide-oral-Contexte-GO-15min.md).
+- [Diaporama animé GO](Smart-Fridge-Proposition-GO.html), avec les parcours Antonin, Xavier et TK, les notes, les schémas et les sources.
+- [Présentation GO en PDF](Smart-Fridge-Proposition-GO.pdf).
+- [Guide de passage et minutage](Guide-Proposition-GO.md).
+- [Pitch mobile de TK](TK-pitch-mobile.html).
 - [Tableau du Gantt simplifié](Gantt-simplifie-oral.html).
 - [Gantt simplifié en PDF](Gantt-simplifie-oral.pdf).
 
@@ -14,4 +15,4 @@ Les flèches permettent de naviguer. F active le plein écran, N affiche les not
 
 ## Archives
 
-Les [anciennes versions](archives/) sont conservées pour référence. Leurs feuilles de style et scripts restent à côté des fichiers HTML correspondants.
+Les [anciennes versions](archives/) sont conservées pour référence. Le dossier principal ne contient que les supports actuellement utiles pour l’oral.

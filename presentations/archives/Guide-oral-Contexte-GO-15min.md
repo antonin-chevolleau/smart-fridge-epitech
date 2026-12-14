@@ -2,7 +2,7 @@
 
 Durée cible de 15 minutes, hors questions. Chaque slide a un temps cible d’une minute. Cela donne cinq minutes par personne. Le temps réel dépend du débit et doit être vérifié en répétition.
 
-Ouvrir [la présentation](Smart-Fridge-Contexte-GO-15min.html). Les versions précédentes sont conservées.
+Ouvrir [la présentation](Smart-Fridge-Contexte-GO-15min.html). Cette version est conservée dans les archives.
 
 ## Déroulement
 
@@ -45,7 +45,7 @@ Les notes accessibles avec la touche N contiennent les explications, les transit
 
 ## Tableau de Gantt à fournir
 
-Le [tableau simplifié](Gantt-simplifie-oral.html) reprend les dates du Gantt V2, de M0 à M30. Il comporte une vue par trimestres et un tableau des périodes, jalons et actions. La préparation du lancement commence à M24 et chevauche l’industrialisation jusqu’à M27.
+Le [tableau simplifié](../Gantt-simplifie-oral.html) reprend les dates du Gantt V2, de M0 à M30. Il comporte une vue par trimestres et un tableau des périodes, jalons et actions. La préparation du lancement commence à M24 et chevauche l’industrialisation jusqu’à M27.
 
 ## Sources et hypothèses
 
