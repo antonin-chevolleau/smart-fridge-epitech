@@ -42,3 +42,33 @@ Statut : ✅ vérifiée · ⚠️ à vérifier
 | 27 | Eurostat | Labour cost levels by NACE Rev. 2 activity (lc_lci_lev) : coût horaire du travail, France 2024 : 43,4 € (ensemble) et 45,7 € (industrie manufacturière) | 2024 | [ec.europa.eu](https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table?lang=en) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) · [`11-communication-executive.md`](../livrables/11-communication-executive.md) · [`12-revue.md`](../livrables/12-revue.md) |
 | 28 | Amazon Web Services | AWS IoT Core : Pricing (connexion d'un appareil : 0,042 $ par an, région États-Unis Est) | en ligne | [aws.amazon.com](https://aws.amazon.com/iot-core/pricing/) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) |
 | 29 | Eurostat | Mean hourly earnings by sex, occupation and economic activity (earn_ses22_47) : salaire horaire brut en France, 2022 : 20,13 € (toutes catégories), 37,56 € (cadres dirigeants), 26,97 € (professions intellectuelles) | 2022 | [ec.europa.eu](https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_47/default/table?lang=en) | ✅ vérifiée | [`08-budget.md`](../livrables/08-budget.md) · [`12-revue.md`](../livrables/12-revue.md) |
+
+## Usage des sources 30 à 56
+
+| 30 | ANSSI | Sécurité des objets connectés | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/les-objets-connectes) | ⚠️ | — |
+| 31 | NIST | NISTIR 8259 | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259) | ⚠️ | — |
+| 32 | NIST | NISTIR 8259A | en ligne | [doi.org](https://doi.org/10.6028/NIST.IR.8259A) | ⚠️ | — |
+| 33 | ENISA | Cybersecurity for SMEs | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/cybersecurity-guide-for-smes) | ⚠️ | — |
+| 34 | ENISA | Threat Landscape | en ligne | [www.enisa.europa.eu](https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024) | ⚠️ | — |
+| 35 | OWASP | IoT Top 10 | en ligne | [owasp.org](https://owasp.org/www-project-internet-of-things/) | ⚠️ | — |
+| 36 | CISA | Securing Internet of Things Devices | en ligne | [www.cisa.gov](https://www.cisa.gov/topics/internet-things) | ⚠️ | — |
+| 37 | FTC | Internet of Things report | en ligne | [www.ftc.gov](https://www.ftc.gov/reports/internet-things-privacy-security-era-connected-devices) | ⚠️ | — |
+| 38 | ICO | Smart products guidance | en ligne | [ico.org.uk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/online-tracking-and-messaging/how-do-we-comply-with-data-protection-law/connected-devices/) | ⚠️ | — |
+| 39 | EDPB | Guidelines 3/2019 | en ligne | [www.edpb.europa.eu](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video-devices_en) | ⚠️ | — |
+| 40 | CNIL | Guide de la sécurité des données personnelles | en ligne | [www.cnil.fr](https://www.cnil.fr/fr/securite-des-donnees) | ⚠️ | — |
+| 41 | ANSSI | Recommandations relatives à l’authentification | en ligne | [cyber.gouv.fr](https://cyber.gouv.fr/publications/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe) | ⚠️ | — |
+| 42 | ADEME | Gaspillage alimentaire | en ligne | [agirpourlatransition.ademe.fr](https://agirpourlatransition.ademe.fr/particuliers/conso/alimentation/gaspillage-alimentaire) | ⚠️ | — |
+| 43 | FAO | Food loss and waste | en ligne | [www.fao.org](https://www.fao.org/platform-food-loss-waste/en/) | ⚠️ | — |
+| 44 | UNEP | Food Waste Index Report 2024 | en ligne | [www.unep.org](https://www.unep.org/resources/publication/food-waste-index-report-2024) | ⚠️ | — |
+| 45 | Eurostat | Household consumption by purpose | en ligne | [ec.europa.eu](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Household_consumption_by_purpose) | ⚠️ | — |
+| 46 | INSEE | Ménages et familles | en ligne | [www.insee.fr](https://www.insee.fr/fr/statistiques/2381488) | ⚠️ | — |
+| 47 | Commission européenne | Right to repair | en ligne | [commission.europa.eu](https://commission.europa.eu/law/law-topic/consumer-protection-law/consumer-contract-law/representation-and-guarantees-consumers_en) | ⚠️ | — |
+| 48 | Commission européenne | Energy label | en ligne | [energy-efficient-products.ec.europa.eu](https://energy-efficient-products.ec.europa.eu/ecodesign-and-energy-label/understanding-energy-label_en) | ⚠️ | — |
+| 49 | EUR-Lex | RGPD, article 25 | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2016/679/oj#d1e2238-1-1) | ⚠️ | — |
+| 50 | EUR-Lex | Data Act | en ligne | [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | ⚠️ | — |
+| 51 | ISO | ISO/IEC 27001 overview | en ligne | [www.iso.org](https://www.iso.org/isoiec-27001-information-security.html) | ⚠️ | — |
+| 52 | ISO | ISO/IEC 27402 IoT security | en ligne | [www.iso.org](https://www.iso.org/standard/80375.html) | ⚠️ | — |
+| 53 | Bluetooth SIG | Core Specification | en ligne | [www.bluetooth.com](https://www.bluetooth.com/specifications/specs/core-specification-5-4/) | ⚠️ | — |
+| 54 | Connectivity Standards Alliance | Matter | en ligne | [csa-iot.org](https://csa-iot.org/all-solutions/matter/) | ⚠️ | — |
+| 55 | GS1 | Digital Link standard | en ligne | [www.gs1.org](https://www.gs1.org/standards/gs1-digital-link) | ⚠️ | — |
+| 56 | NielsenIQ | Connected consumers | en ligne | [nielseniq.com](https://nielseniq.com/global/en/insights/analysis/2023/the-connected-consumer/) | ⚠️ | — |

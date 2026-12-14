@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiche interactive de préparation à l'oral de TK pour le projet Smart Fridge.">
+  <title>TK — Préparation oral Smart Fridge</title>
+  <style>
+    :root {
+      --ink: #17231f;
+      --muted: #64736d;
+      --paper: #f7f8f3;
+      --card: #ffffff;
+      --line: #dce5df;
+      --green: #176b55;
+      --green-dark: #0e493b;
+      --mint: #dff3e9;
+      --amber: #f5b84b;
+      --rose: #fff0e8;
+      --shadow: 0 16px 38px rgba(24, 54, 44, .08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--green); }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+    .shell { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .hero {
+      color: #f4fff9;
+      background: radial-gradient(circle at 85% 12%, rgba(245,184,75,.22), transparent 28%), var(--green-dark);
+      padding: 64px 0 52px;
+    }
+    .eyebrow { margin: 0 0 12px; color: #a7dcc7; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3 { line-height: 1.15; letter-spacing: -.025em; }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(2.5rem, 6vw, 5.2rem); }
+    .hero p { max-width: 680px; margin: 22px 0 0; color: #cde7dc; font-size: 1.1rem; }
+    .hero-grid { display: grid; grid-template-columns: 1.6fr .8fr; gap: 48px; align-items: end; }
+    .score {
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.08);
+      backdrop-filter: blur(8px);
+    }
+    .score strong { display: block; font-size: 2rem; color: #fff; }
+    .score span { color: #cde7dc; }
+    nav { position: sticky; top: 0; z-index: 3; border-bottom: 1px solid var(--line); background: rgba(247,248,243,.94); backdrop-filter: blur(12px); }
+    .nav-inner { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; }
+    nav a { flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; color: var(--muted); font-size: .9rem; text-decoration: none; }
+    nav a:hover { color: var(--green-dark); background: var(--mint); }
+    main { padding: 48px 0 80px; }
+    section { scroll-margin-top: 78px; margin-bottom: 54px; }
+    .section-heading { display: flex; gap: 18px; align-items: baseline; margin-bottom: 20px; }
+    .section-number { color: var(--green); font-size: .85rem; font-weight: 900; letter-spacing: .12em; }
+    h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 3rem); }
+    h3 { margin: 0 0 10px; font-size: 1.25rem; }
+    .lead { max-width: 760px; color: var(--muted); font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid.two { grid-template-columns: repeat(2, 1fr); }
+    .card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+    .card p:last-child { margin-bottom: 0; }
+    .tag { display: inline-block; margin-bottom: 14px; padding: 4px 9px; border-radius: 999px; color: var(--green-dark); background: var(--mint); font-size: .78rem; font-weight: 800; }
+    .warning { border-left: 5px solid var(--amber); background: #fffaf0; }
+    .quote { margin: 24px 0; padding: 24px 28px; border-radius: var(--radius); color: var(--green-dark); background: var(--mint); font-size: 1.2rem; font-weight: 750; }
+    ul { padding-left: 1.2rem; }
+    li + li { margin-top: 8px; }
+    .checklist { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .checklist label { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
+    .checklist input { flex: 0 0 auto; width: 20px; height: 20px; margin-top: 3px; accent-color: var(--green); }
+    .checklist input:checked + span { color: var(--muted); text-decoration: line-through; }
+    details { border-bottom: 1px solid var(--line); }
+    summary { padding: 18px 0; cursor: pointer; font-weight: 800; }
+    details p { margin: 0 0 18px; color: var(--muted); }
+    .sources { color: var(--muted); font-size: .92rem; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero { padding: 42px 0 36px; }
+      .hero-grid, .grid, .grid.two { grid-template-columns: 1fr; }
+      .hero-grid { gap: 28px; }
+      main { padding-top: 32px; }
+    }
+    @media print {
+      nav { display: none; }
+      .hero { color: #000; background: none; padding: 0 0 24px; }
+      .hero p, .score span { color: #333; }
+      .card { box-shadow: none; break-inside: avoid; }
+      section { margin-bottom: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell hero-grid">
+      <div>
+        <p class="eyebrow">Smart Fridge · préparation orale</p>
+        <h1>TK : risques, écueils et limites</h1>
+        <p>Une fiche pour comprendre ton passage, parler avec tes mots et répondre aux questions du jury.</p>
+      </div>
+      <div class="score" aria-label="Objectif de la présentation">
+        <strong>À retenir</strong>
+        <span>Nous préparons une décision go/no-go ; nous ne validons pas encore le produit.</span>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Navigation de la fiche">
+    <div class="shell nav-inner">
+      <a href="#message">Message clé</a>
+      <a href="#marche">Marché</a>
+      <a href="#fiabilite">Fiabilité</a>
+      <a href="#prix">Prix</a>
+      <a href="#limites">Limites</a>
+      <a href="#questions">Questions</a>
+      <a href="#checklist">Checklist</a>
+    </div>
+  </nav>
+
+  <main class="shell">
+    <section id="message">
+      <div class="section-heading"><span class="section-number">00</span><h2>Message clé</h2></div>
+      <div class="quote">« Notre projet ne prouve pas encore que le réfrigérateur connecté sera adopté, fiable ou rentable. Il structure les études nécessaires pour décider avec moins d'incertitude. »</div>
+      <p class="lead">Ne dis pas que le produit est déjà validé. Ton rôle est de montrer les incertitudes importantes et la manière prévue pour les réduire.</p>
+    </section>
+
+    <section id="marche">
+      <div class="section-heading"><span class="section-number">01</span><h2>Risques de marché</h2></div>
+      <div class="grid">
+        <article class="card"><span class="tag">Adoption</span><h3>Le besoin est-il assez fort ?</h3><p>Les foyers peuvent ne pas percevoir assez de valeur pour payer plus cher. Il faut vérifier les irritants avant d'investir dans un prototype ou une industrialisation.</p><p><strong>Réponse :</strong> entretiens, questionnaire et comparaison des profils de foyers.</p></article>
+        <article class="card"><span class="tag">Prix</span><h3>La valeur justifie-t-elle le surcoût ?</h3><p>Une personne peut se déclarer intéressée sans être prête à payer. Il faut distinguer intérêt, valeur perçue et volonté de payer.</p><p><strong>Réponse :</strong> mesure prudente, seuil de décision et méthode limitant le biais déclaratif.</p></article>
+        <article class="card"><span class="tag">Concurrence</span><h3>Pourquoi choisir notre produit ?</h3><p>Les concurrents sont les réfrigérateurs classiques, les applications mobiles et les appareils connectés déjà vendus.</p><p><strong>Réponse :</strong> benchmark des offres, prix, fonctions, avis et différenciateurs.</p></article>
+      </div>
+      <div class="card warning" style="margin-top:16px"><h3>Données personnelles</h3><p>Une collecte trop intrusive peut bloquer l'adoption. La caméra ou le suivi du contenu du foyer doivent rester des hypothèses à tester, avec minimisation des données et finalités claires.</p></div>
+    </section>
+
+    <section id="fiabilite">
+      <div class="section-heading"><span class="section-number">02</span><h2>Écueil n°3 : fiabilité non démontrée</h2></div>
+      <p class="lead">Nous n'avons pas encore de prototype ni de résultats d'essais. La fiabilité est donc une hypothèse, pas une preuve.</p>
+      <div class="grid two">
+        <div class="card"><h3>Ce qui reste incertain</h3><ul><li>Reconnaissance des aliments.</li><li>Détection des dates et des stocks.</li><li>Pertinence des alertes.</li><li>Fonctionnement en cas de panne réseau.</li><li>Risque d'erreurs et de perte de confiance.</li></ul></div>
+        <div class="card"><h3>Comment la vérifier</h3><p>Construire un prototype, organiser un pilote et définir des indicateurs de performance avant de conclure.</p><p>Le froid doit rester fonctionnel localement, même si les fonctions connectées ou le cloud sont indisponibles.</p></div>
+      </div>
+      <div class="quote">« Nous ne validons pas la fiabilité dans ce projet : nous définissons comment elle devra être testée. »</div>
+    </section>
+
+    <section id="prix">
+      <div class="section-heading"><span class="section-number">03</span><h2>Écueil n°4 : peu de prix publics</h2></div>
+      <div class="card"><p>Les fabricants publient rarement leurs coûts internes. Les prix en ligne ne sont pas toujours comparables à un coût industriel, surtout pour le développement, la certification, le cloud et l'industrialisation.</p><div class="grid two"><div><h3>Ce qui est sourcé</h3><p>Le coût du travail s'appuie sur des données Eurostat et des références salariales.</p></div><div><h3>Ce qui reste hypothétique</h3><p>Les autres postes sont des ordres de grandeur à confirmer par des devis fournisseurs, de laboratoire ou d'hébergement.</p></div></div></div>
+      <div class="quote">« Nous avons sourcé ce qui était publiquement vérifiable. Pour le reste, nous avons utilisé des hypothèses clairement marquées, à remplacer par des devis avant un go industriel. »</div>
+    </section>
+
+    <section id="limites">
+      <div class="section-heading"><span class="section-number">04</span><h2>Limites du projet</h2></div>
+      <div class="grid two">
+        <div class="card"><h3>À dire clairement</h3><ul><li>Aucune étude utilisateur n'a encore été menée.</li><li>Aucun prototype fonctionnel n'a été testé.</li><li>Les coûts hors travail sont des ordres de grandeur.</li><li>Les hypothèses ne sont pas toutes confirmées par l'équipe.</li></ul></div>
+        <div class="card"><h3>Conséquence</h3><p>Le budget n'est pas un devis ferme, la fiabilité n'est pas démontrée et les risques d'adoption et de prix restent à confirmer.</p><p>Le projet définit les études à mener ; il ne réalise pas encore la validation complète du produit.</p></div>
+      </div>
+    </section>
+
+    <section id="questions">
+      <div class="section-heading"><span class="section-number">05</span><h2>Questions probables</h2></div>
+      <details><summary>Pourquoi poursuivre si la fiabilité n'est pas démontrée ?</summary><p>Nous ne recommandons pas encore le lancement industriel. Nous recommandons de poursuivre les études qui permettront de confirmer ou d'infirmer les hypothèses avant le go/no-go.</p></details>
+      <details><summary>Pourquoi présenter des fourchettes de prix ?</summary><p>Parce que les prix publics couvrent mal les coûts industriels, de certification et de développement. Une fourchette est plus honnête qu'un chiffre précis mais invérifiable.</p></details>
+      <details><summary>Quel est le risque de marché principal ?</summary><p>L'adoption : si le problème n'est pas assez important pour les foyers, les fonctions et la technologie ne suffiront pas à justifier le surcoût.</p></details>
+      <details><summary>Quelle est la prochaine étape ?</summary><p>Tester les hypothèses avec une recherche utilisateur, un benchmark concurrentiel et une analyse plus solide des coûts, puis mettre à jour le registre des risques et la décision go/no-go.</p></details>
+    </section>
+
+    <section id="checklist">
+      <div class="section-heading"><span class="section-number">06</span><h2>Checklist avant l'oral</h2></div>
+      <ul class="checklist">
+        <li><label><input type="checkbox"><span>Je sais expliquer la différence entre hypothèse, estimation et preuve.</span></label></li>
+        <li><label><input type="checkbox"><span>Je peux citer les trois risques de marché : adoption, prix, concurrence.</span></label></li>
+        <li><label><input type="checkbox"><span>Je sais expliquer pourquoi la fiabilité n'est pas encore démontrée.</span></label></li>
+        <li><label><input type="checkbox"><span>Je sais distinguer les coûts sourcés des hypothèses budgétaires.</span></label></li>
+        <li><label><input type="checkbox"><span>Je connais les limites sans présenter le projet comme un échec.</span></label></li>
+        <li><label><input type="checkbox"><span>Je peux répondre en moins d'une minute à chaque question probable.</span></label></li>
+      </ul>
+    </section>
+
+    <p class="sources">Documents de référence : <a href="TK-oral.md">fiche détaillée TK</a> · <a href="livrables/12-revue.md">revue de groupe</a> · <a href="livrables/09-risques.md">registre des risques</a> · <a href="livrables/02-plan-de-recherche.md">plan de recherche</a>.</p>
+  </main>
+
+  <footer><div class="shell">Smart Fridge · fiche de révision TK · fonctionne hors ligne, imprimable avec Ctrl/Cmd + P.</div></footer>
+</body>
+</html>
