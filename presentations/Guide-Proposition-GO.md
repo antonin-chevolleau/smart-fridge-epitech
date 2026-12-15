@@ -44,9 +44,9 @@ Le total cible est de quinze minutes, avec cinq minutes pour chacun. Les temps s
 - Slide 3, la grille de cent points illustre les 91 % de personnes équipées d’un smartphone.
 - Slide 8, la chaîne relie les prototypes aux essais puis aux appareils pilotes.
 - Slide 9, les deux budgets empilés utilisent la même échelle et incluent tous les postes et la réserve.
-- Slide 10, le parcours relie les entretiens et les tests à la décision commerciale.
+- Slide 10, partir du dernier aliment jeté, observer le rangement, puis mesurer le temps et les erreurs pour saisir un yaourt et sa date. Comparer ensuite deux offres à prix affichés auprès d’environ 400 personnes. Le mécanisme de récompense reste à définir.
 - Slide 11, les étapes de collecte, de traitement et de partage montrent les questions de protection des données.
-- Slide 12, l’arbre relie les résultats aux décisions de poursuivre, compléter ou arrêter en l’état.
+- Slide 12, chaque risque est estimé par l’équipe selon sa probabilité et son impact (1 faible, 2 moyen, 3 fort). Le [registre](../livrables/09-risques.md) donne 3 × 3 pour le prix, 2 × 3 pour l’adoption et 2 × 2 pour la concurrence. Dès 6, le risque est suivi à chaque décision.
 - Slide 13, l’escalier illustre les financements par jalon. Sa hauteur ne représente pas un montant.
 - Slide 15, le schéma montre comment une marge divisée par deux double le nombre de ventes nécessaire, à budget fixe.
 - Slide 17, la conclusion réunit la tranche demandée et les trois actions de lancement, de mesure et de décision.
